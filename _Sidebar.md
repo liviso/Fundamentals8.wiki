@@ -1,8 +1,8 @@
-##Calendario del curso
+##Course Calendar
 
 
-###Presentación de Curso
-* [¿Como me llamo?](./home#como_me_llamo)
-* [¿Donde trabajo? ¿Cuál es mi puesto o rol?](./home#como_me_llamo)
-* [¿Cuál ha sido mi experiencia con Java?](./home#como_me_llamo)
-* [¿Cuál es mi expectativa del Curso?](./home#como_me_llamo)
+###Presentation of course
+* [What is your name?](./home#como_me_llamo)
+* [where do you work?](./home#como_me_llamo)
+* [What is the most interesting place you have visited?](./home#como_me_llamo)
+* [Why are you interested in Java?](./home#como_me_llamo)
