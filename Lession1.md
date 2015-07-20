@@ -21,3 +21,6 @@
 
 8. Desplegar la carpeta con el nombre "HEY_LOCAL_MACHINE" -> "SOFTWARE" -> "JAVASOFT" -> "JAVA RUNTIME ENVIRONMENT", seleccionar este directorio y editar el archivo de nombre "Current Version" y colocar 1.8.
 ![](http://snag.gy/wXim6.jpg)
+
+9. Abrir una terminal como administrador y escribir "java -version"
+![](http://snag.gy/Yi6xS.jpg)
