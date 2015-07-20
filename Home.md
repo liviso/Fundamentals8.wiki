@@ -15,6 +15,6 @@
 * Implement intermediate Java programming and objectoriented (OO) concepts
 
 
-##Nuestro _path_ profesional (_¿A dondé  vamos a llegar?_)
-![curriculum java](http://snag.gy/HNHdY.jpg)
+##The curriculum Java
+![curriculum java](http://snag.gy/aBFPV.jpg)
 
