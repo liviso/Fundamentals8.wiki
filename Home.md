@@ -15,6 +15,6 @@
 * Implement intermediate Java programming and objectoriented (OO) concepts
 
 
-##The curriculum Java
+##The Java curriculum
 ![curriculum java](http://snag.gy/aBFPV.jpg)
 
