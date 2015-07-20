@@ -8,6 +8,10 @@
 * [Why are you interested in Java?](./home#como_me_llamo)
 
 ###Lesson 2: What Is a Java Program?
+
+* [Practica 1](practica1)
+    + [Definición de un stateless ejb]
+
 ###Lesson 3: Creating a Java Main Class
 ###Lesson 4: Data in a Cart
 ###Lesson 5: Managing Multiple Items
