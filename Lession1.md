@@ -13,7 +13,7 @@
 5. Crear una nueva variable del sistema, con el nombre "JAVA_HOME", y coocar la ruta correspondiente donde se instalo el jdk 8.
 ![](http://snag.gy/9gYuB.jpg)
 
-6. Buscar la variable del sistema con el nombre de "PATH", y añadir la variable creada anteriormente, indicando la ruta del jdk 8 hasta la carpeta (bin).
+6. Buscar la variable del sistema con el nombre de "PATH", y añadir la variable creada anteriormente, indicando la ruta del jdk 8 hasta la carpeta (bin). (Es muy importante colocar un punto y coma separando instrucciones  -> ;)
 ![](http://snag.gy/3FHFJ.jpg)
 
 7. Pulsar la tecla Windows+R y escribir regedit.
