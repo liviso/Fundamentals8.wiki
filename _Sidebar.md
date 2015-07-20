@@ -15,4 +15,4 @@
 * Lesson 5: Managing Multiple Items
 
 ## Practica 1
-* Configurar las variables de entorno
+* [Configurar las variables de entorno](https://github.com/liviso/Fundamentals8/wiki/Lession1)
