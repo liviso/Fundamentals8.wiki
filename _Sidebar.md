@@ -16,3 +16,4 @@
 
 ## Practica 1
 * [Configurar las variables de entorno](https://github.com/liviso/Fundamentals8/wiki/Lession1)
+* Mi primer Programa (https://github.com/liviso/Fundamentals8/wiki/Lession1)
