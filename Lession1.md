@@ -15,3 +15,9 @@
 
 6. Buscar la variable del sistema con el nombre de "PATH", y añadir la variable creada anteriormente, indicando la ruta del jdk 8 hasta la carpeta (bin).
 ![](http://snag.gy/3FHFJ.jpg)
+
+7. Pulsar la tecla Windows+R y escribir regedit.
+![](http://snag.gy/anVyt.jpg)
+
+8. Desplegar la carpeta con el nombre "HEY_LOCAL_MACHINE" -> "SOFTWARE" -> "JAVASOFT" -> "JAVA RUNTIME ENVIRONMENT", seleccionar este directorio y editar el archivo de nombre "Current Version" y colocar 1.8.
+![](http://snag.gy/wXim6.jpg)
