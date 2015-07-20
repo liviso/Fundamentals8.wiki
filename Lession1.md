@@ -9,3 +9,9 @@
 
 4. Seleccionar Variables de Entorno 
 ![](http://snag.gy/jQmUy.jpg)
+
+5. Crear una nueva variable del sistema, con el nombre "JAVA_HOME", y coocar la ruta correspondiente donde se instalo el jdk 8.
+![](http://snag.gy/9gYuB.jpg)
+
+6. Buscar la variable del sistema con el nombre de "PATH", y añadir la variable creada anteriormente, indicando la ruta del jdk 8 hasta la carpeta (bin).
+![](http://snag.gy/3FHFJ.jpg)
