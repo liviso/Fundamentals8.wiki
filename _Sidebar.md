@@ -13,3 +13,6 @@
 * Lesson 3: Creating a Java Main Class
 * Lesson 4: Data in a Cart
 * Lesson 5: Managing Multiple Items
+
+## Practica 1
+* Configurar las variables de entorno
