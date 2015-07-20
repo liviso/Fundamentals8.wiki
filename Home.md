@@ -1,7 +1,7 @@
 # ¡Hola Curso!
 
 
-###¿Cómo me llamo?
+###[como me llamo](https://github.com/liviso/Fundamentals8/wiki/Home/_edit)
 ###¿Dónde trabajo? ¿Cuál es mi puesto o rol?
 ###¿Cuál ha sido mi experiencia con Java?
 ###¿Cuál es mi expectativa del Curso?
