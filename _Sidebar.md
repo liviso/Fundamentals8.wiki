@@ -9,7 +9,10 @@
 
 ###Lesson 2: What Is a Java Program?
 
-* [Practica 1](practica1)
+* [Que es un programa](./Lession2#¿Qué es un programa?)
+* [Características de Java](./Lession2#Características de Java)
+* [La Maquina Virtual de Java](./Lession#Java Virtual Machine)
+* [Ediciones de Java](./Lession#Ediciones Java)
     + [Definición de un stateless ejb]
 
 ###Lesson 3: Creating a Java Main Class
