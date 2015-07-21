@@ -11,8 +11,8 @@
 
 * [Que es un programa](./Lession2#¿Qué es un programa?)
 * [Características de Java](./Lession2#Características de Java)
-* [La Maquina Virtual de Java](./Lession#Java Virtual Machine)
-* [Ediciones de Java](./Lession#Ediciones Java)
+* [La Maquina Virtual de Java](./Lession2#Java Virtual Machine)
+* [Ediciones de Java](./Lession2#Ediciones Java)
     + [Definición de un stateless ejb]
 
 ###Lesson 3: Creating a Java Main Class
