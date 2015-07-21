@@ -6,4 +6,4 @@ Un programa informático es un conjunto de instrucciones que se ejecutan en un o
 
 ### Java Virtual Machine
 
-![](http://snag.gy/f0mWR.jpg)
+![](http://snag.gy/GG4Lo.jpg)
