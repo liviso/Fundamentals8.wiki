@@ -7,10 +7,11 @@ Un programa informático es un conjunto de instrucciones que se ejecutan en un o
 ### Características de Java
 1. Orientado a Objetos
 2. Multiplataforma
-3. Trabaja sobre una JVM 
-4. Recolector de Basura
-5. Distribuido (Clouster)
-6. Portable
+3. Portable
+4. Trabaja sobre una JVM 
+5. Recolector de Basura
+6. Distribuido (Clouster)
+
 
 ### Java Virtual Machine
 
