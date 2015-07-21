@@ -16,3 +16,9 @@ Un programa informático es un conjunto de instrucciones que se ejecutan en un o
 ### Java Virtual Machine
 
 ![](http://snag.gy/GG4Lo.jpg)
+
+La Máquina Virtual de Java Es un entorno de ejecución para aplicaciones java, cuya finalidad es la de adaptar los programas Java compilados a las características del Sistema Operativo donde se van a ejecutar.
+
+Cuando se compila un .java se genera uno o varios archivos .class de código binario (uno por cada clase), denominados bytecodes.
+
+Los bytecodes no pueden ser ejecutados directamente por ningún sistema operativo, es durante la fase de ejecución cuando los archivos .class se someten a un proceso de interpretación, consiste en traducir los bytecodes a código ejecutable por el Sistema Operativo, esta operación es realizada por la JVM.
