@@ -37,7 +37,7 @@ tipo variable1, variable2, variable3;
 
 ![](http://snag.gy/LnMpm.jpg)
 
-Ejemplo de variables usando (_) para datos enteros, y 0x para hexadecimales.
+Ejemplo de variables usando (_)  y 0x .
 ![](http://snag.gy/lCHUo.jpg)
 
 **Tipo de dato String **
