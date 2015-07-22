@@ -21,5 +21,5 @@
 
 ##Practica 1
 * [Configurar las variables de entorno](./Practice1)
-* [Mi primer Programa](./Practice1#Configurar_Las_variables_de_Entorno)
+* [Mi primer Programa](./Practice1#Mi_primer_Programa)
 
