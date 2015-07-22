@@ -1,5 +1,6 @@
 ### ¿Qué es una Clase Java?
 Una  clase es componente básico (bloque de construcción) de una aplicación Java.  
+
 ![](http://snag.gy/0K1BZ.jpg)
 ### Estructura de una Clase
 
