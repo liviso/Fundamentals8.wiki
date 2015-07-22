@@ -4,6 +4,7 @@ Un programa informático es un conjunto de instrucciones que se ejecutan en un o
 * La mayoría de los programas están escritos en código de alto nivel (legible).
 * Debe ser traducido a código máquina
 
+
 ### Características de Java
 1. Orientado a Objetos
 2. Multiplataforma
@@ -28,3 +29,16 @@ Los bytecodes no pueden ser ejecutados directamente por ningún sistema operativ
 * Java Standar Edition (Java SE)
 * Java Enterprise Edition (Java EE)
 * Java Micro Edition (Java ME)
+
+### Java es un Lenguaje Orientado a Objetos
+ 
+* Abstracción
+* Modular
+* Encapsulamiento
+* Herencia
+* Polimorfismo
+
+### ¿Què es un objeto?
+Un objeto puede caracterizar una entidad física (un teléfono, un cliente, etc), o una entidad abstracta (un numero, una fecha, una ecuación matemática).
+
+Todos los objetos son instancias de una clase.
