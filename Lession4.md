@@ -36,3 +36,13 @@ También es posible declarar en una misma instruccion varias variables de igual 
 tipo variable1, variable2, variable3;
 
 ![](http://snag.gy/LnMpm.jpg)
+
+Ejemplo de variables usando (_) para datos enteros, y 0x para hexadecimales.
+![](http://snag.gy/lCHUo.jpg)
+
+**Tipo de dato String **
+
+![](http://snag.gy/34zQu.jpg)
+
+Las variables String pueden ser concatenadas con el operador (+)
+![](http://snag.gy/iKH3i.jpg)
