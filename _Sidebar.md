@@ -35,6 +35,7 @@
 
 ### Practica 2
 * Entrada y Salida de Datos
+* Operadores
 
 ###Lesson 5: Managing Multiple Items
 
