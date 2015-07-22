@@ -7,6 +7,6 @@ Permite comprobar una condición dentro de un programa. En caso de que la instru
 Expresiones Booleanas
 Recuerde que un tipo de datos booleano puede tener sólo dos valores posibles: **true** y **false**.
 De la misma manera, una expresión booleana, compuesto por una combinación de variables, valores y operadores, también debe evaluar a verdadero o falso.
-Mayor que (>)
-Menor o igual que (<=)
-Igual a (==). 
+* Mayor que (>)
+* Menor o igual que (<=)
+* Igual a (==). 
