@@ -19,4 +19,5 @@ Operadores Relacionales
 ![](http://snag.gy/wgDCJ.jpg)
 
 Ejemplo
+
 ![](http://snag.gy/GXuU3.jpg)
