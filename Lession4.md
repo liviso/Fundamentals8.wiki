@@ -9,3 +9,28 @@
 |float| 32 bits | 
 |double| 64 bits | 
 |boolean| - | 
+
+Los datos primitivos se pueden organizar en cuatro tipos:
+* Numéricos enteros. Son los tipo byte, short, int y long.
+* Carácter: El tipo char representa un carácter codificado en el sistema unicode.
+* Numérico decimal: Los tipos float y double representan números decimales en coma flotante.
+* Lógicos: El tipo boolean es el tipo de dato lógico , los dos unicos posibles valores que puede representar un dato lógico son true y false.
+
+### Variables
+Es un espacio físico de memoria donde un programa puede almacenar un dato para su posterior utilización.
+
+**Tipos de datos de una variable **
+* Tipos primitivos: Variable conteniendo un tipo primitivo.
+* Tipo objeto: Variable conteniendo una referencia a un objeto.
+
+**Declaración de variables**
+
+Una variable se declara como: tipo_dato nombre_variable.
+
+**Reglas**
+* Debe comenzar con un carácter alfabético.
+* No puede contener espacios , signos de puntuación, o secuencias de escape.
+* No puede utilizarse como nombre de variable una palabra reservada a Java.
+
+También es posible declarar en una misma instruccion varias variables de igual tipo.
+tipo variable1, variable2, variable3;
