@@ -34,3 +34,5 @@ Una variable se declara como: tipo_dato nombre_variable.
 
 También es posible declarar en una misma instruccion varias variables de igual tipo.
 tipo variable1, variable2, variable3;
+
+![](http://snag.gy/LnMpm.jpg)
