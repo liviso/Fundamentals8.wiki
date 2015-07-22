@@ -24,3 +24,11 @@
 
 9. Abrir una terminal como administrador y escribir "java -version"
 ![](http://snag.gy/Yi6xS.jpg)
+
+### Mi primer Programa
+1. Crear una Carpeta con el nombre "Lession 2", y crear un archivo java con el nombre "HelloWorld"
+2. Crear la siguiente Estructura
+http://snag.gy/3Tg64.jpg
+
+3. Abrir la linea de comandos y compilar la clase "HelloWorld"
+http://snag.gy/yrqgv.jpg
