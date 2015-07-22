@@ -33,6 +33,8 @@
  + [Reglas]
 * Operadores
 
+### Practica 2
+* Entrada y Salida de Datos
 ###Lesson 5: Managing Multiple Items
 
 
