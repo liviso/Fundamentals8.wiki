@@ -13,3 +13,10 @@ De la misma manera, una expresión booleana, compuesto por una combinación de v
 * Mayor que (>)
 * Menor o igual que (<=)
 * Igual a (==). 
+
+Operadores Relacionales
+
+![](http://snag.gy/wgDCJ.jpg)
+
+Ejemplo
+![](http://snag.gy/GXuU3.jpg)
