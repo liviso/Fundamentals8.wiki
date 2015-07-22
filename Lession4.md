@@ -60,5 +60,5 @@ Las variables String pueden ser concatenadas con el operador (+)
 ![](http://snag.gy/28Bvs.jpg)
 
 Nota: 
-x++= Cuando el operador esta después de la variable (posfijo) se va a operar la variable después de ser utilizado.
-++x= Cuando el operador esta antes de la variable (prefijo) se va a operar la variable antes de ser utilizado.
+* x++= Cuando el operador esta después de la variable (posfijo) se va a operar la variable después de ser utilizado.
+* ++x= Cuando el operador esta antes de la variable (prefijo) se va a operar la variable antes de ser utilizado.
