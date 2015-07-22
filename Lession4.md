@@ -46,3 +46,7 @@ Ejemplo de variables usando (_)  y 0x .
 
 Las variables String pueden ser concatenadas con el operador (+)
 ![](http://snag.gy/iKH3i.jpg)
+
+### Operadores Matemáticos
+
+![](http://snag.gy/5PdXx.jpg)
