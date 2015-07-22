@@ -13,7 +13,6 @@
 * [Características de Java](./Lession2#Características_de_Java)
 * [La Maquina Virtual de Java](./Lession2#Java_Virtual_Machine)
 * [Ediciones de Java](./Lession2#Ediciones_Java)
-    + [Definición de un stateless ejb]
 
 ###Lesson 3: Creating a Java Main Class
 * ¿Qué es una Clase Java?
@@ -23,10 +22,17 @@
 * Salida de Consola
 * Pregunta de Certificación
 
-###Lesson 4: Data in a Cart
-###Lesson 5: Managing Multiple Items
-
 ##Practica 1
 * [Configurar las variables de entorno](./Practice1)
 * [Mi primer Programa](./Practice1#Mi_primer_Programa)
+
+###Lesson 4: Data in a Cart
+* Tipos de datos Primitivos
+* Variables
+ + [Declaración de variables]
+ + [Reglas]
+* Operadores
+
+###Lesson 5: Managing Multiple Items
+
 
