@@ -9,13 +9,20 @@
 
 ###Lesson 2: What Is a Java Program?
 
-* [Que es un programa](./Lession2#¿Qué es un programa?)
-* [Características de Java](./Lession2#Características de Java)
-* [La Maquina Virtual de Java](./Lession2#Java Virtual Machine)
-* [Ediciones de Java](./Lession2#Ediciones Java)
+* [Que es un programa](./Lession2#¿Qué_es_un_programa?)
+* [Características de Java](./Lession2#Características_de_Java)
+* [La Maquina Virtual de Java](./Lession2#Java_Virtual_Machine)
+* [Ediciones de Java](./Lession2#Ediciones_Java)
     + [Definición de un stateless ejb]
 
 ###Lesson 3: Creating a Java Main Class
+* ¿Qué es una Clase Java?
+* Estructura de una Clase
+* Paquetes Java
+* El método Principal
+* Salida de Consola
+* Pregunta de Certificación
+
 ###Lesson 4: Data in a Cart
 ###Lesson 5: Managing Multiple Items
 
