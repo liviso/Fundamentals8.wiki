@@ -21,3 +21,9 @@ Operadores Relacionales
 Ejemplo
 
 ![](http://snag.gy/GXuU3.jpg)
+
+### Estructuras de Repetición
+
+¿Qué es un arreglo?
+* Bloque de memoria ordenado consecutivamente que almacena datos del mismo tipo y es de tamaño estático. 
+![](http://snag.gy/AjfTi.jpg)
