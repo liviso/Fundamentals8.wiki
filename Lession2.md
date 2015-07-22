@@ -42,3 +42,6 @@ Los bytecodes no pueden ser ejecutados directamente por ningún sistema operativ
 Un objeto puede caracterizar una entidad física (un teléfono, un cliente, etc), o una entidad abstracta (un numero, una fecha, una ecuación matemática).
 
 Todos los objetos son instancias de una clase.
+
+### Como compilar un programa en Java? 
+![](http://snag.gy/KAUcr.jpg)
