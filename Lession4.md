@@ -40,7 +40,7 @@ tipo variable1, variable2, variable3;
 Ejemplo de variables usando (_)  y 0x .
 ![](http://snag.gy/lCHUo.jpg)
 
-**Tipo de dato String **
+**Tipo de dato String**
 
 ![](http://snag.gy/34zQu.jpg)
 
