@@ -26,4 +26,9 @@ Ejemplo
 
 ¿Qué es un arreglo?
 * Bloque de memoria ordenado consecutivamente que almacena datos del mismo tipo y es de tamaño estático. 
+* Cada elemento es accedido por un indice 
+* El primer elemento del incide es 0
+
+![](http://snag.gy/vD4p3.jpg)
+
 ![](http://snag.gy/AjfTi.jpg)
