@@ -31,4 +31,30 @@ Ejemplo
 
 ![](http://snag.gy/vD4p3.jpg)
 
-![](http://snag.gy/AjfTi.jpg)
+Sintaxis
+
+![](http://snag.gy/AC9oD.jpg)
+
+Tipos de Arrays
+* Anónimos
+* Irregulares
+* Explícitos
+* Implícitos
+
+### Estructuras de Repetición 
+
+**Ciclo For**
+La instrucción repetitiva **for** permite ejecutar un conjunto de instrucciones un número determinado de veces.
+
+Sintaxis
+
+for(inicialización; condición; incremento){
+sentencias
+}
+
+**For-each**
+
+A partir de la versión 5 de java, se incorpora esta instrucción, facilita el recorrido de arrays y colecciones para la recuperación de su contenido, eliminando la necesidad de utilizar una variable de control que sirva de indice para acceder a las distintas posiciones.
+
+Sintaxis
+![](http://snag.gy/EiuQX.jpg)
