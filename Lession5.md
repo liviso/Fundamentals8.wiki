@@ -60,3 +60,19 @@ A partir de la versión 5 de java, se incorpora esta instrucción, facilita el r
 Sintaxis
 
 ![](http://snag.gy/EiuQX.jpg)
+
+**Ciclo While**
+
+Permite ejecutar un bloque de instrucciones mientras se cumpla una determinada condición dentro del programa.
+
+Sintaxis
+
+while( condición ){  sentencias }
+
+**Ciclo do-While**
+
+Se ejecutan las instrucciones y luego se comprueba la condición, lo que garantiza que el bloque de instrucciones se ejecute por lo menos una vez.
+
+Sintaxis
+
+![](http://snag.gy/KVnSC.jpg)
