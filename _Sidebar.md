@@ -15,24 +15,25 @@
 * [Ediciones de Java](./Lession2#Ediciones_Java)
 
 ###Lesson 3: Creating a Java Main Class
-* ¿Qué es una Clase Java?
-* Estructura de una Clase
-* Paquetes Java
-* El método Principal
-* Salida de Consola
-* Pregunta de Certificación
+* [¿Qué es una Clase Java?](./Lession3)
+* [Estructura de una Clase](./Lession3)
+* [Paquetes Java](./Lession3)
+* [El método Principal](./Lession3)
+* [Salida de Consola](./Lession3)
+* [Pregunta de Certificación](./Lession3)
 
 ##Practica 1
 * [Configurar las variables de entorno](./Practice1)
 * [Mi primer Programa](./Practice1#Mi_primer_Programa)
 
 ###Lesson 4: Data in a Cart
-* Tipos de datos Primitivos
-* Variables
+* [Tipos de datos Primitivos](./Lession4)
+* [Variables](./Lession4)
  + [Declaración de variables]
  + [Reglas]
-* Operadores
+* [Operadores](./Lession4)
 
 ###Lesson 5: Managing Multiple Items
-
+* [Estructuras de Control](./Lession5)
+* [Estructuras de Repetición](./Lession5)
 
