@@ -76,3 +76,18 @@ Se ejecutan las instrucciones y luego se comprueba la condición, lo que garanti
 Sintaxis
 
 ![](http://snag.gy/MwBsN.jpg)
+
+**Salidas Forzadas de un Bucle** 
+
+
+**Break**
+
+La utilización del **break** provoca una salida forzada del bucle, continuando la ejecución del programa en la primera sentencia situada después del mismo.
+
+**Continue**
+
+Provoca que el bucle detenga la iteración actual y pase, en caso del _for_, a ejecutar la instrucción de incremento o , en el caso de _while_, a comprobar la condición de entrada.
+
+Ejemplo
+
+![](http://snag.gy/7GpW3.jpg)
