@@ -22,25 +22,6 @@ Ejemplo
 
 ![](http://snag.gy/GXuU3.jpg)
 
-### Estructuras de Repetición
-
-¿Qué es un arreglo?
-* Bloque de memoria ordenado consecutivamente que almacena datos del mismo tipo y es de tamaño estático. 
-* Cada elemento es accedido por un indice 
-* El primer elemento del indice es 0
-
-![](http://snag.gy/vD4p3.jpg)
-
-Sintaxis
-
-![](http://snag.gy/AC9oD.jpg)
-
-Tipos de Arrays
-* Anónimos
-* Irregulares
-* Explícitos
-* Implícitos
-
 ### Estructuras de Repetición 
 
 **Ciclo For**
@@ -91,3 +72,21 @@ Provoca que el bucle detenga la iteración actual y pase, en caso del _for_, a e
 Ejemplo
 
 ![](http://snag.gy/7GpW3.jpg)
+
+**¿Qué es un arreglo?**
+
+* Bloque de memoria ordenado consecutivamente que almacena datos del mismo tipo y es de tamaño estático. 
+* Cada elemento es accedido por un indice 
+* El primer elemento del indice es 0
+
+![](http://snag.gy/vD4p3.jpg)
+
+Sintaxis
+
+![](http://snag.gy/AC9oD.jpg)
+
+Tipos de Arrays
+* Anónimos
+* Irregulares
+* Explícitos
+* Implícitos
