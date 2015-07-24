@@ -10,7 +10,7 @@ Los objetos tienen propiedades como, tamaño, nombre, forma, color, y también t
 
 La abstracción permite no preocuparse de los detalles accesorios, y generalizar y centrarse en los aspectos que permiten tener una visión global del problema.
 
-http://snag.gy/KzHKK.jpg
+![](http://snag.gy/KzHKK.jpg)
 
 Modelo de Propiedades y Comportamientos
 
