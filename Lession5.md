@@ -67,7 +67,7 @@ Permite ejecutar un bloque de instrucciones mientras se cumpla una determinada c
 
 Sintaxis
 
-while( condición ){  sentencias }
+![](http://snag.gy/YZEVi.jpg)
 
 **Ciclo do-While**
 
@@ -75,4 +75,4 @@ Se ejecutan las instrucciones y luego se comprueba la condición, lo que garanti
 
 Sintaxis
 
-![](http://snag.gy/KVnSC.jpg)
+![](http://snag.gy/MwBsN.jpg)
