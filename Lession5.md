@@ -4,6 +4,16 @@
 
 Permite comprobar una condición dentro de un programa. En caso de que la instrucción se cumpla se ejecutara un conjunto de instrucciones, mientras que no se cumple, se podrá optar por ejecutar otro conjunto diferente de instrucciones o por no ejecutar ninguna.
 
+A la hora de utilizar esta instrucción hay que tener en cuenta lo siguiente:
+
+* La condición de comprobación puede ser cualquier expresión cuyo resultado sea de tipo boolean (true o false), en cualquier otro caso se producirá un error de compilación. El siguiente código representa una utilización incorrecta del if
+
+http://snag.gy/V6td2.jpg
+
+* El bloque **else** es opcional. En este caso, si la condición no se cumple el programa continuará su ejecución en la siguiente linea después de la llave de cierre "}" del if.
+
+* Cuando el bloque de sentencias, del _if_, o del _else_, está formado únicamente por la instrucción, la utilización de las llaves delimitadoras es opcional. No obstante, para una mayor claridad del código, se recomienda su uso en cualquier caso.
+
 ![](http://snag.gy/JJGNQ.jpg)
 
 **Expresiones Booleanas**
