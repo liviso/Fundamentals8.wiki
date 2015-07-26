@@ -17,7 +17,9 @@ A la hora de utilizar esta instrucción hay que tener en cuenta lo siguiente:
 * Cuando el bloque de sentencias, del _if_, o del _else_, está formado únicamente por la instrucción, la utilización de las llaves delimitadoras es opcional. No obstante, para una mayor claridad del código, se recomienda su uso en cualquier caso. 
 
 El siguiente ejemplo hace referencia al ultimo punto, (el utilizar las llaves { } es opcional).
-![Ejemplo 1](http://snag.gy/TgBrv.jpg) 
+Se debe de ingresar una fecha, (dia/mes/año) y se comprueba que sea una fecha valida
+
+![Ejemplo 1](http://snag.gy/WhPeX.jpg) 
 
 
 Ejemplo 2. Programa que pide un número y revisa si dicho número es par o impar
