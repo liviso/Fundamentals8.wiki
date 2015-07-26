@@ -29,10 +29,10 @@ Una variable se declara como: tipo_dato nombre_variable.
 
 **Reglas**
 * Debe comenzar con un carácter alfabético.
-* No puede contener espacios , signos de puntuación, o secuencias de escape.
+* No puede contener espacios , signos de puntuación, o secuencias de escape, puede contener $ y _.
 * No puede utilizarse como nombre de variable una palabra reservada a Java.
 
-También es posible declarar en una misma instruccion varias variables de igual tipo.
+También es posible declarar en una misma instrucción varias variables de igual tipo.
 tipo variable1, variable2, variable3;
 
 ![](http://snag.gy/LnMpm.jpg)
