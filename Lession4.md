@@ -49,7 +49,7 @@ Las variables String pueden ser concatenadas con el operador (+)
 
 **Pero que pasa cuando queremos que las comillas dobles estén presentes en el mensaje de salida**
 
-Necesitamos usar una secuencia de escape (\), en este caso seria de la siguiente manera: 
+Necesitamos usar una secuencia de escape, en este caso seria de la siguiente manera: 
 
 ![](http://snag.gy/DHsuT.jpg)
 
