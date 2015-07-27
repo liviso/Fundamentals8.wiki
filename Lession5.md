@@ -90,13 +90,25 @@ Sintaxis
 
 La utilización del **break** provoca una salida forzada del bucle, continuando la ejecución del programa en la primera sentencia situada después del mismo.
 
+Ejemplo
+
+![](http://snag.gy/lH5q9.jpg)
+
+Al ejecutar el código anterior
+
+![](http://snag.gy/zZtQJ.jpg)
+
 **Continue**
 
 Provoca que el bucle detenga la iteración actual y pase, en caso del _for_, a ejecutar la instrucción de incremento o , en el caso de _while_, a comprobar la condición de entrada.
 
 Ejemplo
 
-![](http://snag.gy/7GpW3.jpg)
+![](http://snag.gy/7TMfd.jpg)
+
+Al ejecutar el programa anterior:
+
+![](http://snag.gy/no4GX.jpg)
 
 **¿Qué es un arreglo?**
 
