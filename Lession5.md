@@ -43,7 +43,7 @@ Ejemplo 2. Programa que pide un número y revisa si dicho número es par o impar
 
 ![](http://snag.gy/IjOPx.jpg)
 
-Ejemplo 3. Utilizando la sentencia **if-else** 
+Ejemplo 3. Utilizando la sentencia **else-if** 
 
 ![](http://snag.gy/VsUU4.jpg)
 
