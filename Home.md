@@ -1,9 +1,6 @@
 # ¡Java Fundamentals 8!
 
-###What is your name?
-###What do you do for a living, and where do you work?
-###What is the most interesting place you have visited?
-###Why are you interested in Java?
+![](http://snag.gy/NbF24.jpg)
 
 
 ![Dukes](http://snag.gy/LxD1C.jpg)
