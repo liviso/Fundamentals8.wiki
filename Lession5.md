@@ -149,3 +149,7 @@ Tipos de Arrays
 * Irregulares
 * Explícitos
 * Implícitos
+
+Ejemplo. El siguiente programa muestra el día de la semana de acuerdo al número ingresado
+
+![](http://snag.gy/B6jxe.jpg)
