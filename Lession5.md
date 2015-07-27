@@ -6,6 +6,23 @@ Permite comprobar una condición dentro de un programa. En caso de que la instru
 
 ![](http://snag.gy/JJGNQ.jpg)
 
+**Expresiones Booleanas**
+
+Recuerde que un tipo de datos booleano puede tener sólo dos valores posibles: **true** y **false**.
+De la misma manera, una expresión booleana, compuesto por una combinación de variables, valores y operadores, también debe evaluar a verdadero o falso.
+* Mayor que (>)
+* Menor o igual que (<=)
+* Igual a (==). 
+
+Operadores Relacionales
+
+![](http://snag.gy/wgDCJ.jpg)
+
+Ejemplo
+
+![](http://snag.gy/GXuU3.jpg)
+
+
 A la hora de utilizar esta instrucción hay que tener en cuenta lo siguiente:
 
 * La condición de comprobación puede ser cualquier expresión cuyo resultado sea de tipo boolean (true o false), en cualquier otro caso se producirá un error de compilación. El siguiente código representa una utilización incorrecta del if
@@ -26,25 +43,9 @@ Ejemplo 2. Programa que pide un número y revisa si dicho número es par o impar
 
 ![](http://snag.gy/IjOPx.jpg)
 
-Ejemplo 3. Utilizando la sentencia **if** de forma anidada.
+Ejemplo 3. Utilizando la sentencia **if-else** 
 
-
-
-**Expresiones Booleanas**
-
-Recuerde que un tipo de datos booleano puede tener sólo dos valores posibles: **true** y **false**.
-De la misma manera, una expresión booleana, compuesto por una combinación de variables, valores y operadores, también debe evaluar a verdadero o falso.
-* Mayor que (>)
-* Menor o igual que (<=)
-* Igual a (==). 
-
-Operadores Relacionales
-
-![](http://snag.gy/wgDCJ.jpg)
-
-Ejemplo
-
-![](http://snag.gy/GXuU3.jpg)
+![](http://snag.gy/VsUU4.jpg)
 
 ### Estructuras de Repetición 
 
