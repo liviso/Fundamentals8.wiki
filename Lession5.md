@@ -89,6 +89,10 @@ Sintaxis
 
 ![](http://snag.gy/YZEVi.jpg)
 
+Ejemplo
+
+![](http://snag.gy/dyNvv.jpg)
+
 **Ciclo do-While**
 
 Se ejecutan las instrucciones y luego se comprueba la condición, lo que garantiza que el bloque de instrucciones se ejecute por lo menos una vez.
@@ -96,6 +100,10 @@ Se ejecutan las instrucciones y luego se comprueba la condición, lo que garanti
 Sintaxis
 
 ![](http://snag.gy/MwBsN.jpg)
+
+Ejemplo: El siguiente programa muestra números naturales
+
+![](http://snag.gy/fWxfM.jpg)
 
 **Salidas Forzadas de un Bucle** 
 
