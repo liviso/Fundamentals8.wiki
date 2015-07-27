@@ -29,8 +29,8 @@
 ###Lesson 4: Data in a Cart
 * [Tipos de datos Primitivos](./Lession4)
 * [Variables](./Lession4)
- + [Declaración de variables]
- + [Reglas]
+ + Declaración de variables
+ + Reglas
 * [Operadores](./Lession4)
 
 ###Lesson 5: Managing Multiple Items
