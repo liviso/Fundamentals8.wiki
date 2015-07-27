@@ -47,6 +47,11 @@ Ejemplo de variables usando (_)  y 0x .
 Las variables String pueden ser concatenadas con el operador (+)
 ![](http://snag.gy/iKH3i.jpg)
 
+**Pero que pasa cuando queremos que las comillas dobles estén presentes en el mensaje de salida**
+
+Necesitamos usar una secuencia de escape, en este caso seria de la siguiente manera: 
+
+
 ### Operadores Matemáticos
 
 ![](http://snag.gy/5PdXx.jpg)
