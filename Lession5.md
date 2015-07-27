@@ -53,7 +53,7 @@ Ejemplo 3. Utilizando la sentencia **else-if**
 
 La instrucción repetitiva **for** permite ejecutar un conjunto de instrucciones un número determinado de veces.
 
-La  ejecución  del  ciclo _for_  comienza  con  la  instrucción  de  inicialización,  la  cual  suele  realizar la inicialización de una variable de control incluyendo su declaración. A continuación se comprueba la condición cuyo resultado  debe  ser  siempre de tipo _boolean_; en caso  de  que  el resultado sea _true_, se  ejecutarán  las instrucciones delimitadas por el bloque de llaves {}, después se ejecutara la instrucción de incremento, y volverá a comprobarse la condición. En el momento de que la instrucción sea false, las instrucciones del bloque no se ejecutarán.
+La  ejecución  del  ciclo _for_  comienza  con  la  instrucción  de  inicialización,  la  cual  suele  realizar la inicialización de una variable  de  control  incluyendo su declaración. A continuación se comprueba la condición cuyo resultado  debe  ser  siempre de tipo _boolean_; en caso  de  que  el resultado sea _true_, se  ejecutarán  las instrucciones delimitadas por el bloque de llaves {}, después se ejecutara la instrucción de incremento, y volverá a comprobarse la condición. En el momento de que la instrucción sea false, las instrucciones del bloque no se ejecutarán.
 
 Sintaxis
 
@@ -67,7 +67,11 @@ Sobre la utilización de la instrucción for hay que tener en cuenta lo siguient
 
 ![](http://snag.gy/bRW3J.jpg)
 
-* La inicialización, condición e incremento son opcionales. En cualquier caso, el delimitador de instrucciones ; siempre debe de estar presente. Por ejemplo: 
+* Si se declara una variable en la instrucción de inicialización, está será accesible únicamente desde el interior del for.
+
+* Al igual que sucede con el if, las llaves delimitadoras del bloque solamente son obligatorias si el for está compuesto por más de una instrucción.
+
+![](http://snag.gy/biae1.jpg) 
 
 **For-each**
 
