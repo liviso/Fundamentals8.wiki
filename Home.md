@@ -3,8 +3,6 @@
 ![](http://snag.gy/NbF24.jpg)
 
 
-![Dukes](http://snag.gy/LxD1C.jpg)
-
 ##Course Objectives
 
 * Demonstrate knowledge of basic programming language concepts
