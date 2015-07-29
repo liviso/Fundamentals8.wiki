@@ -38,3 +38,10 @@ Con la variable de referencia creada,  con un operador punto (.) se puede accede
 Objetos con otro objeto como una propiedad
 
 ![](http://snag.gy/ireEX.jpg)
+
+### Referencia de Objetos en Memoria
+*Stack:
+
+*Heap:
+
+![](http://snag.gy/QLc4p.jpg)
