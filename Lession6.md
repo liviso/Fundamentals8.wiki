@@ -6,6 +6,9 @@
 
 ![](http://snag.gy/5Wm0L.jpg)
 
+**Componentes de una clase**
+![](http://snag.gy/p4obY.jpg)
+
 ### Programación Orientada a Objetos (POO)
 
 La programación orientada a objetos se puede definir como una técnica o estilo de programación que utiliza objetos como bloques esenciales de construcción. Los elementos básicos de la POO son: objetos, métodos y clases.
