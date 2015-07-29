@@ -4,7 +4,7 @@
 * Describe las propiedades de un objeto y su comportamiento.
 * Es usado para crear instancias de objetos.
 
-![](http://snag.gy/OObgi.jpg)
+![](http://snag.gy/5Wm0L.jpg)
 
 ### Programación Orientada a Objetos (POO)
 
