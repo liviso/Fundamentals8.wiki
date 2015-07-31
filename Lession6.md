@@ -58,4 +58,9 @@ Se inicia el recolector de basura, y significa que ese espacio estará disponibl
 
 ![](http://snag.gy/JkvHO.jpg)
 
+Una variable creada para un arreglo es una referencia de un objeto, no es un tipo de dato primitivo.
+
+int[]  ages = new ages[4];
+
+
 ![](http://snag.gy/Ytroc.jpg)
