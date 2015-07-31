@@ -93,3 +93,8 @@ El siguiente programa muestra el número de veces que aparece un caracter dentro
 * String substring(int inicio, int final). Devuelve un trozo de la cadena sobre la que se aplicará. La subcadena devuelta está formada por los caracteres que van desde la posición indicada en _inicio_, hasta la posición _final._
 
 Ejemplo
+```java
+ String s="Texto de prueba";
+ System.out.println("Tamaño de la cadena: "+s.length());
+ System.out.println(s.substring(9,15));
+```
