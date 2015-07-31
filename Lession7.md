@@ -148,3 +148,40 @@ String [] cads=dias.split(",");
         }
 ```
 
+
+### La clase StringBuilder
+
+Declarando una instancia
+![](http://snag.gy/gig46.jpg)
+
+Un objeto de StringBuilder representa una cadena de texto modificable (mutable). Provee métodos a través de los cuales podemos insertar nuevos caracteres, eliminar algunos o todos y cambiar los caracteres contenidos en las diferentes posiciones del String.
+
+El siguiente programa utiliza un StringBuffer para concatenar n caracteres sobre un string. Al final muestra la cadena resultante y el tiempo que insumió todo el proceso. 
+```java
+  //Obtengo el milisegundo actual
+        long hi=System.currentTimeMillis();
+        
+        //Instancio un StringBuilder
+        StringBuilder sb= new StringBuilder();
+        
+        //Concatenar ncaracteres
+        int n=10000;
+        
+        char c;
+        for(int i=0; i<n; i++){
+            //obtengo caracteres entre 'A' y 'Z'
+            c=(char) ('A'+i%('Z'-'A'+1));
+            //concaneno el caracter en el StringBuilder
+            sb.append(c);
+        }
+        //obtengo el milisegundo actual
+        long hf=System.currentTimeMillis();
+        
+        //muestro la cadena resultante
+        System.out.println(sb.toString());
+        
+        //muestro la cantidad de milisegundos insumidos
+        System.out.println((hf-hi)+" milisegundos");
+```
+
+![](http://snag.gy/byUcm.jpg)
