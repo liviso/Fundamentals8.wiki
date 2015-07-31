@@ -10,6 +10,9 @@ Recordando algunos tipos de dato primitivo....
 ![](http://snag.gy/CdciB.jpg)
 
 ![](http://snag.gy/sVwSV.jpg)
+
+Ejemplo
+
 ``` java
 long intToLong = 6;
 double intToDouble = 3; 
@@ -41,5 +44,40 @@ Esta regla tiene dos excepciones:
 
 * Cuando la variable destino es char y el origen es numérico, independientemente del tipo especifico, la conversión no podrá ser automática.
 
+Ejemplo
+
+``` java
+int k=5, p;
+short s=10;
+char c='ñ';
+float h;
+
+p=c; //conversion char a int
+h=k; //conversion int a float
+k=s; //conversion short a int
+
+``` 
 
 **Conversión Explicita**
+
+Cuando no se cumplan las condiciones para una conversión implícita, está podrá realizarse explicitamente utilizando la expresión.
+
+variable_destino= (tipo_destino) dato origen;
+
+Con esta expresión le estamos diciendo al compilador que convierta dato_origen a tipo_destino para que pueda ser almacenado en variable_destino. A esta operación se le conoce como casting.
+
+Ejemplo 
+
+``` java
+char c;
+byte k;
+int p=400;
+double d=34.6;
+
+c=(char) d; //Se elimina la parte decimal truncando.
+k=(byte) p; //Se produce una perdida de datos pero la conversión es posible.
+
+int longToInt = (int)20L;
+short doubleToShort = (short)3.0; 
+
+``` 
