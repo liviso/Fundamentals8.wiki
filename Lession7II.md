@@ -81,3 +81,7 @@ int longToInt = (int)20L;
 short doubleToShort = (short)3.0; 
 
 ``` 
+
+_**Cuidado con el Casting **_
+
+![](http://snag.gy/y4WAG.jpg)
