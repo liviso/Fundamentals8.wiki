@@ -9,6 +9,10 @@ Ejemplo:
 
 ![](http://snag.gy/aaguN.jpg)
 
+**Convenciones de Métodos**
+
+Los métodos siempre deben de comenzar con minúscula. En el caso de tener un nombre compuesto por más de una pablabra, entonces, cada inicial debe comenzar en mayúscula, salvo la primera. 
+
 **¿Cómo llamar a un método desde otra clase?**
 
 ![](http://snag.gy/0kVyt.jpg)
