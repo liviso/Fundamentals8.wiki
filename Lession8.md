@@ -8,3 +8,7 @@ Un método de tipo void es un método sin retorno.
 Ejemplo: 
 
 ![](http://snag.gy/aaguN.jpg)
+
+### ¿Cómo llamar a un método desde otra clase?
+
+![](http://snag.gy/0kVyt.jpg)
