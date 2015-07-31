@@ -68,3 +68,5 @@ Necesitamos usar una secuencia de escape, en este caso seria de la siguiente man
 Nota: 
 * x++= Cuando el operador esta después de la variable (posfijo) se va a operar la variable después de ser utilizado.
 * ++x= Cuando el operador esta antes de la variable (prefijo) se va a operar la variable antes de ser utilizado.
+
+![](http://snag.gy/nR1mK.jpg)
