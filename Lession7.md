@@ -208,3 +208,9 @@ long hi=System.currentTimeMillis();
 ```
 
 ![](http://snag.gy/H4POa.jpg)
+
+La clase **StringBuffer** y **StringBuilder** disponen de los mismos métodos y por lo tanto tienen la misma utilidad.
+
+La principal diferencia entre ambas está en el hecho de que los métodos de StringBuffer son de tipo Synchronized para poder ser utilizados en aplicaciones multihilo, los de StringBuilder no lo son, mejorando el rendimiento en aplicaciones en un único hilo.
+
+
