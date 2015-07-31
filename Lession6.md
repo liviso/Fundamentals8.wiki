@@ -64,3 +64,11 @@ int[]  ages = new ages[4];
 
 
 ![](http://snag.gy/Ytroc.jpg)
+
+### Almacenamiento de Arrays en Memoria
+
+int age = 35;
+
+int[] ages = {19, 42, 92};
+
+![](http://snag.gy/Qh01s.jpg)
