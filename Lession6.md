@@ -45,3 +45,7 @@ Objetos con otro objeto como una propiedad
 *Heap: Contiene Objetos
 
 ![](http://snag.gy/QLc4p.jpg)
+
+Una variable es un espacio fisico en  memoria para almacenar un dato. Este lugar en la memoria es el Stack.
+
+Cuando se crea un objeto en Java, como en “new Shirt()”, el objeto se guarda en una parte de la memoria llamada Heap. Cuando asignamos el objeto a una variable como en “myShirt= new Shirt()”, lo que guardamos en Shirt es la dirección de memoria Heap donde está el objeto.
