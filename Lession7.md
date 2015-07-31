@@ -61,7 +61,7 @@ String lc = (greet + "DY").toLowerCase();
 
 **Principales métodos de la clase String **
 * int **length()**. Devuelve el número de caracteres de la cadena sobre la que se aplica.
-* boolean equals(String otra). Compara la cadena con otra. haciendo distinción entre mayusculas y minusculas, se debe de utilizar este método en vez del operador ==, cuando se van a comparar dos cadenas de texto:
+* boolean equals(String otra). Compara la cadena con otra. haciendo distinción entre mayúsculas y minúsculas, se debe de utilizar este método en vez del operador ==, cuando se van a comparar dos cadenas de texto:
 ```java
 String s1="Hola Mundo";
 String s2=new String (s1);
@@ -72,9 +72,9 @@ System.out.println(s1+" equals "+s2+" "+s1.equals(s2));
 ``` 
  //De este método hablaremos más adelante a detalle
 
-* char **charAt**(int pos). Devuelve el caracter que ocupa la posición indicada dentro de la cadena.
+* char **charAt**(int pos). Devuelve el carácter que ocupa la posición indicada dentro de la cadena.
 
-El siguiente programa muestra el número de veces que aparece un caracter dentro de una cadena.
+El siguiente programa muestra el número de veces que aparece un carácter dentro de una cadena.
 ```java
   String s="Texto de prueba";
         char c='e';
@@ -90,7 +90,7 @@ El siguiente programa muestra el número de veces que aparece un caracter dentro
 
 ![](http://snag.gy/bWRra.jpg)
 
-* String substring(int inicio, int final). Devuelve un trozo de la cadena sobre la que se aplicará. La subcadena devuelta está formada por los caracteres que van desde la posición indicada en _inicio_, hasta la posición _final._
+* String **substring**(int inicio, int final). Devuelve un trozo de la cadena sobre la que se aplicará. La subcadena devuelta está formada por los caracteres que van desde la posición indicada en _inicio_, hasta la posición _final._
 
 Ejemplo
 ```java
@@ -98,3 +98,18 @@ Ejemplo
  System.out.println(s.substring(9,15));
 ```
 ![](http://snag.gy/bt1Rq.jpg)
+
+* int indexOf(String cad). Devuelve la posición de la cadena indicada en el parámetro, dentro de la cadena principal. Si no aparece devuelve -1. Se suele utilizar bastante este método para comprobar si un determinado carácter se encuentra presente en una cadena.
+
+Ejemplo
+```java
+        String texto="Primero resuelves el problema, después escribes el código";
+        String cadena="Primero";
+        
+        if(texto.indexOf(cadena)!=-1){
+            System.out.println("Se encuentra la cadena: ");
+        }
+        else{
+             System.out.println("No se encuentra la cadena");
+        }
+```
