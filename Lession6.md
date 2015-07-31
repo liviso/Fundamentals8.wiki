@@ -54,3 +54,8 @@ Cuando se crea un objeto en Java, como en “new Shirt()”, el objeto se guarda
 
 En el ejemplo anterior myShirt y yourShirt apuntan al mismo objeto. 
 Se inicia el recolector de basura, y significa que ese espacio estará disponible para almacenar objetos.
+
+
+![](http://snag.gy/JkvHO.jpg)
+
+![](http://snag.gy/Ytroc.jpg)
