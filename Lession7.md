@@ -1,3 +1,32 @@
+En Java las cadenas de caracteres no corresponden a ningún tipo básico, si no que son objetos pertenecientes a la clase java.lang.String.
+
+**Creación de objetos String**
+
+Para crear un objeto String, podemos utilizar el operador **new**. La siguiente instrucción crea un objeto String a partir de la cadena indicada y lo referencia con la variable s: 
+
+```java
+     String s= new String ("Texto de Prueba"); 
+```
+
+Sin embargo, dada la amplia utilización de estos objetos dentro de un programa, Java permite crear y asignar un objeto de tipo String a una variable de la misma forma que se realiza con cualquier tipo de dato primitivo.
+
+```java
+     String s="Texto de Prueba"; 
+```
+
+**Inmutabilidad de los objetos String**
+
+En Java, las cadenas de caracteres son objetos inmutables, esto significa que una vez que el objeto se ha creado, no puede ser modificado.
+
+Ejemplo:
+
+```java
+     String s="Hola";
+     s=s+ "que tal";
+```
+
+Al concatenar "Hola" con "que tal" se esta creando un nuevo objeto de texto "Hola que tal".
+ 
 ### Cómo funciona la concatenación de Strings en Memoria?
 
 El método concat se utiliza aquí, y se crea un nuevo objeto de tipo String y se devuelve una nueva cadena de referencia que apunta a este nuevo objeto.
