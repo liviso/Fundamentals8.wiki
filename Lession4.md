@@ -70,3 +70,7 @@ Nota:
 * ++x= Cuando el operador esta antes de la variable (prefijo) se va a operar la variable antes de ser utilizado.
 
 ![](http://snag.gy/nR1mK.jpg)
+
+Ejemplo
+
+![](http://snag.gy/YaBig.jpg)
