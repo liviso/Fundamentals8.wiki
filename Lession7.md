@@ -90,6 +90,6 @@ El siguiente programa muestra el número de veces que aparece un caracter dentro
 
 ![](http://snag.gy/bWRra.jpg)
 
-* String substring(int inicio, int final). Devuelve un trozo de la cadena sobre la que se aplicará. La subcadena devuelta está formada por los caracteres que van desde la posición indicada en _inicio_, hasta la posición _final-1._
+* String substring(int inicio, int final). Devuelve un trozo de la cadena sobre la que se aplicará. La subcadena devuelta está formada por los caracteres que van desde la posición indicada en _inicio_, hasta la posición _final._
 
 Ejemplo
