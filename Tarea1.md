@@ -1,5 +1,5 @@
 
-Resolver los siguientes ejercicios utilizando la sentencia if-else
+**Resolver los siguientes ejercicios utilizando la sentencia if-else**
 
 1.- Pedir dos números y decir cuál es el mayor o si son iguales.
 
@@ -7,7 +7,7 @@ Resolver los siguientes ejercicios utilizando la sentencia if-else
 
 3.- Pedir tres números y mostrarlos ordenados de mayor a menor.
 
-Resolver los siguientes ejercicios utilizando la estructura de repetición for
+**Resolver los siguientes ejercicios utilizando la estructura de repetición for**
 
 1.- Leer 10 números e imprimir solamente los números positivos.
 
