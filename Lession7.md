@@ -58,3 +58,32 @@ o
 ```java
 String lc = (greet + "DY").toLowerCase();
 ```
+
+**Principales métodos de la clase String **
+* int **length()**. Devuelve el número de caracteres de la cadena sobre la que se aplica.
+* boolean equals(String otra). Compara la cadena con otra. haciendo distinción entre mayusculas y minusculas, se debe de utilizar este método en vez del operador ==, cuando se van a comparar dos cadenas de texto:
+```java
+String s1="Hola Mundo";
+String s2=new String (s1);
+        
+// s2=s1;
+System.out.println(s1+"=="+s2+" "+(s1==s2) );
+System.out.println(s1+" equals "+s2+" "+s1.equals(s2));
+``` 
+ //De este método hablaremos más adelante a detalle
+
+* char **charAt**(int pos). Devuelve el caracter que ocupa la posición indicada dentro de la cadena.
+
+El siguiente programa muestra el número de veces que aparece un caracter dentro de una cadena.
+```java
+  String s="Texto de prueba";
+        char c='e';
+        int count=0;
+        
+        for(int i=0; i<s.length();i++){
+            if(s.charAt(i)==c){
+                count++;
+            }
+        }
+        System.out.println("La letra "+c+" aparece "+count+ " veces");
+``` 
