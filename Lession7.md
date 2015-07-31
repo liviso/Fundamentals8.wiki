@@ -18,3 +18,14 @@ Una llamada al método puede devolver un solo valor de cualquier tipo. Un ejempl
      String hello = "Hello World";
      int stringLength = hello.length(); 
 ```
+
+**Llamadas de métodos de la clase String, que devuelven un objeto**
+
+```java
+String greet = " HOW ".trim();
+String lc = greet + "DY".toLowerCase();
+```
+o
+```java
+String lc = (greet + "DY").toLowerCase();
+```
