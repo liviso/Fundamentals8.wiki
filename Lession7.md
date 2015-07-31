@@ -101,12 +101,17 @@ Ejemplo
 
 * int **indexOf**(String cad). Devuelve la posición de la cadena indicada en el parámetro, dentro de la cadena principal. Si no aparece devuelve -1. Se suele utilizar bastante este método para comprobar si un determinado carácter se encuentra presente en una cadena.
 
-Ejemplo
+Ejemplo. Se muestra la posición de dicho caracter (-) en la cadena 
+
+![](http://snag.gy/UJgTd.jpg)
+
+Usando el método contains.
+
 ```java
         String texto="Primero resuelves el problema, después escribes el código";
         String cadena="Primero";
         
-        if(texto.indexOf(cadena)!=-1){
+        if(texto.contains(cadena)){
             System.out.println("Se encuentra la cadena");
         }
         else{
@@ -114,6 +119,5 @@ Ejemplo
         }
 ```
 
-Otro ejemplo, el cual muestra la posición de dicho caracter (-) en la cadena 
+* String replace (char old, char new). Devuelve la cadena resultante de sustituir todas las apariciones del primer caracter, por el segundo caracter.
 
-![](http://snag.gy/UJgTd.jpg)
