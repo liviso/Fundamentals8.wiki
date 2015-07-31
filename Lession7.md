@@ -95,6 +95,6 @@ El siguiente programa muestra el número de veces que aparece un caracter dentro
 Ejemplo
 ```java
  String s="Texto de prueba";
- System.out.println("Tamaño de la cadena: "+s.length());
  System.out.println(s.substring(9,15));
 ```
+![](http://snag.gy/bt1Rq.jpg)
