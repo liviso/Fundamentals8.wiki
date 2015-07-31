@@ -9,6 +9,16 @@ Ejemplo:
 
 ![](http://snag.gy/aaguN.jpg)
 
-### ¿Cómo llamar a un método desde otra clase?
+**¿Cómo llamar a un método desde otra clase?**
 
 ![](http://snag.gy/0kVyt.jpg)
+
+**El Método Constructor**
+
+El constructor de una clase es un método "especial" a través de la cual podremos crear los objetos de la clase. Todas las clases tienen (al menos) un constructor. Podemos definirlo (programarlo) explicitamente o bien aceptar el constructor por defecto que Java definirá por nosotros.
+
+![](http://snag.gy/NFBav.jpg)
+
+Veamos el siguiente Ejemplo: 
+
+![](http://snag.gy/SE8x0.jpg)
