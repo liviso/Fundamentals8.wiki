@@ -9,3 +9,12 @@ En el diagrama, esto se demuestra por el hecho de que la cadena de referencia  m
 Lo mismo ocurre cuando se utiliza el operador (+) para concatenar cadenas.
 
 ![](http://snag.gy/219mZ.jpg)
+
+**Llamadas de métodos de la clase String, que devuelven datos primitivos**
+
+Una llamada al método puede devolver un solo valor de cualquier tipo. Un ejemplo de un método de tipo primitivo int es el siguiente: 
+
+```java
+     String hello = "Hello World";
+     int stringLength = hello.length(); 
+```
