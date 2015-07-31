@@ -40,8 +40,8 @@ Objetos con otro objeto como una propiedad
 ![](http://snag.gy/ireEX.jpg)
 
 ### Referencia de Objetos en Memoria
-*Stack:
+*Stack: Contiene variables locales
 
-*Heap:
+*Heap: Contiene Objetos
 
 ![](http://snag.gy/QLc4p.jpg)
