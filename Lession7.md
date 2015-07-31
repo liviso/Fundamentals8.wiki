@@ -156,7 +156,7 @@ Declarando una instancia
 
 Un objeto de StringBuilder representa una cadena de texto modificable (mutable). Provee métodos a través de los cuales podemos insertar nuevos caracteres, eliminar algunos o todos y cambiar los caracteres contenidos en las diferentes posiciones del String.
 
-El siguiente programa utiliza un StringBuffer para concatenar n caracteres sobre un string. Al final muestra la cadena resultante y el tiempo que insumió todo el proceso. 
+El siguiente programa utiliza un StringBuffer para concatenar n caracteres sobre un string utilizando el método **append**. Al final muestra la cadena resultante y el tiempo que insumió todo el proceso. 
 ```java
   //Obtengo el milisegundo actual
         long hi=System.currentTimeMillis();
@@ -185,3 +185,26 @@ El siguiente programa utiliza un StringBuffer para concatenar n caracteres sobre
 ```
 
 ![](http://snag.gy/byUcm.jpg)
+
+En el siguiente ejemplo se utiliza el operador **"+"**  para concatenar la cadena en la variable String sb.
+```java
+long hi=System.currentTimeMillis();
+        
+        String sb="";
+        
+        int n=10000;
+        
+        char c;
+        for(int i=0; i<n; i++){
+            c=(char) ('A'+i%('A'-'Y'+1));
+            //Concateno usando el operador +
+            sb=sb+c;
+        }
+        long hf=System.currentTimeMillis();
+        
+        System.out.println(sb);
+        
+        System.out.println((hf-hi)+" milisegundos");
+```
+
+![](http://snag.gy/H4POa.jpg)
