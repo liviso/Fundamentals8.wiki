@@ -139,5 +139,12 @@ String frase="Conoce los beneficios de Java 8";
 * String [] **split**(String regex). Devuelve el array de Strings resultante de descomponer la cadena de texto en subcadenas, utilizando como separador de elemento el caracter especificado en el parametro regex.
 
 Ejemplo
+```java
+String dias="Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo";
+String [] cads=dias.split(",");
 
+ for (String diasSemana:cads){
+            System.out.println(diasSemana);
+        }
+```
 
