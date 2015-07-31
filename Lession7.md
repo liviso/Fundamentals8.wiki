@@ -119,5 +119,25 @@ Usando el método contains.
         }
 ```
 
-* String replace (char old, char new). Devuelve la cadena resultante de sustituir todas las apariciones del primer caracter, por el segundo caracter.
+* String** replace** (char old, char new). Devuelve la cadena resultante de sustituir todas las apariciones del primer caracter, por el segundo caracter.
+```java
+        String numero="4,56";
+        String nuevoNum=numero.replace(',', '.');
+        System.out.println(nuevoNum);
+```
+
+* String toUpperCase(). Devuelve la cadena en formato mayúsculas.
+```java
+String frase="Conoce los beneficios de Java 8";
+        String fraseM = frase.toUpperCase();
+```
+* String toLowerCase(). Devuelve la cadena en formato minúsculas.
+```java
+ String frase="¿QUE ES LO NUEVO DE JAVA 8?";
+        String fraseM = frase.toLowerCase();
+```
+* String [] **split**(String regex). Devuelve el array de Strings resultante de descomponer la cadena de texto en subcadenas, utilizando como separador de elemento el caracter especificado en el parametro regex.
+
+Ejemplo
+
 
