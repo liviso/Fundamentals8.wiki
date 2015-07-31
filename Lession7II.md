@@ -82,6 +82,10 @@ short doubleToShort = (short)3.0;
 
 ``` 
 
-_**Cuidado con el Casting **_
+Veamos el siguiente ejemplo: 
+
+![](http://snag.gy/HW1pv.jpg)
+
+_**Cuidado con el Casting**_
 
 ![](http://snag.gy/y4WAG.jpg)
