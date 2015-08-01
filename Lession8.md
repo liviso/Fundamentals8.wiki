@@ -50,7 +50,7 @@ Los métodos pueden retornar valores de distintos tipos
 ¿Cómo hacer que un método retorne un valor?
 
 * Declarar que el método sera con un tipo de retorno, (omitir void).
-* Usar la palabra reservada _return _ dentro del método.
+* Usar la palabra reservada _return_ dentro del método.
 
 Ejemplo:
 
