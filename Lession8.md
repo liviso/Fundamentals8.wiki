@@ -100,3 +100,7 @@ public class Promocion {
     }
 }
 ```
+
+### Paso por valor . Significa que cuando un argumento se pasa a un método, esté método recibe una copia del valor original. 
+
+### Paso por referencia. Significa que cuando argumento se pasa a un método, esté método recibe una dirección de memoria del valor original, no la copia del valor. 
