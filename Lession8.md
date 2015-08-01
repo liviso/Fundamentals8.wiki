@@ -81,3 +81,22 @@ Ejemplo.
 ![](http://snag.gy/4GNnN.jpg) 
 
 **Métodos y variables estáticas en el API de Java**
+
+Las importaciones estáticas es una caracteristica incluida en java a partir de la versión 5.
+consistente en la posibilidad de importar todos los miembros estáticos de una clase, de modo que pueda hacerse referencia a los mismos sin necesidad de utilizar el nombre de la clase delante del método o atributo.
+
+Puede resultar bastante util cuando se utilizan los métodos de la clase Math, ya que todos ellos son estáticos.
+
+``` java
+import static java.lang.Math.pow;
+import static java.lang.System.out;
+
+public class Promocion {
+    public static void main(String[] args) {
+      
+        out.println("Importación estática de la clase System");
+        
+        out.println(pow(2,3));
+    }
+}
+```
