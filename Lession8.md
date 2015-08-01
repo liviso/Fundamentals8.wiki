@@ -26,3 +26,36 @@ El constructor de una clase es un método "especial" a través de la cual podrem
 Veamos el siguiente Ejemplo: 
 
 ![](http://snag.gy/SE8x0.jpg)
+
+**Argumentos y Parámetros**
+
+Un Argumento es un valor que es pasado durante la llamada del método.
+
+![](http://snag.gy/DkK77.jpg)
+
+Un parámetro es una variable definida en la declaración del método.
+
+![](http://snag.gy/u91pw.jpg) 
+
+**Métodos que tienen un cierto número de parámetros**
+
+![](http://snag.gy/7Q9CW.jpg)
+
+**Métodos con tipo de retorno**
+
+Los métodos pueden retornar valores de distintos tipos
+
+![](http://snag.gy/aAuWK.jpg)
+
+¿Cómo hacer que un método retorne un valor?
+
+* Declarar que el método sera con un tipo de retorno, (omitir void).
+* Usar la palabra reservada _return _ dentro del método.
+
+Ejemplo:
+
+![](http://snag.gy/86fg3.jpg)
+
+El siguiente código producen resultados equivalentes (iguales).
+
+![](http://snag.gy/7D8by.jpg)
