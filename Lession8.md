@@ -74,4 +74,10 @@ Los métodos de instancia pueden tener acceso a métodos o campos estáticos.
 
 Los métodos estáticos no pueden acceder a los métodos de instancia o campos. 
 
-Las variables estáticas no están asociadas a objetos concretos de la clase. 
+Las variables estáticas no están asociadas a objetos concretos de la clase.
+
+Ejemplo.
+
+![](http://snag.gy/4GNnN.jpg) 
+
+**Métodos y variables estáticas en el API de Java**
