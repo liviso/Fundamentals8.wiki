@@ -59,3 +59,19 @@ Ejemplo:
 El siguiente código producen resultados equivalentes (iguales).
 
 ![](http://snag.gy/7D8by.jpg)
+
+**¿Cómo seria un código sin métodos?**
+
+![](http://snag.gy/FGlhz.jpg)
+
+### Métodos y campos Estáticos
+
+El modificador _static_ es aplicado a un método o a una variable. 
+
+Los métodos estáticos no dependen de un objeto particular de la clase, se les puede invocar sin necesidad de crear objetos.
+
+Los métodos de instancia pueden tener acceso a métodos o campos estáticos.
+
+Los métodos estáticos no pueden acceder a los métodos de instancia o campos. 
+
+Las variables estáticas no están asociadas a objetos concretos de la clase. 
