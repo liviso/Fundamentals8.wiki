@@ -55,7 +55,7 @@
 ### Lession 8 Creating and Using Methods
 * Métodos
 * Convenciones de métodos
-* El método constuctor
+* El método constructor
 * Argumentos y parámetros
 * Métodos con tipo retorno
 * Métodos y campos estáticos
