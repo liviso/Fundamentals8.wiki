@@ -51,3 +51,12 @@
 * [La Promoción](./Lession7II)
 * [Casteo Implícito](./Lession7II)
 * [Casteo Explicito](./Lession7II)
+
+### Lession 8 Creating and Using Methods
+* Métodos
+* Convenciones de métodos
+* El método constuctor
+* Argumentos y parámetros
+* Métodos con tipo retorno
+* Métodos y campos estáticos
+* Herencia  
