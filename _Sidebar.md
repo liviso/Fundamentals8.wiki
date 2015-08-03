@@ -60,3 +60,9 @@
 * Métodos con tipo retorno
 * Métodos y campos estáticos
 * Herencia  
+
+### Lession 9 Using Encapsulation
+
+### Lession 10 More on Conditionals
+
+### Working with Arrays, Loops, and Dates
