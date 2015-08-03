@@ -39,12 +39,12 @@
 
 ### [Tarea 1] (./Tarea1)
 
-### Describing Objects and Classes
+### Lession6. Describing Objects and Classes
 * [Referencia de Objetos en Memoria](./Lession7)
 * [Almacenamiento de Arrays en Memoria](./Lession7)
+
+### Lession7. Manipulating and Formatting the Data in Your Program
 * [Constantes](./Lession7II)
 * [La Promoción](./Lession7II)
 * [Casteo Implícito](./Lession7II)
 * [Casteo Explicito](./Lession7II)
-
-### Manipulating and Formatting the Data in Your Program
