@@ -119,7 +119,7 @@ Usando el método contains.
         }
 ```
 
-* String** replace** (char old, char new). Devuelve la cadena resultante de sustituir todas las apariciones del primer caracter, por el segundo caracter.
+* String **replace** (char old, char new). Devuelve la cadena resultante de sustituir todas las apariciones del primer caracter, por el segundo caracter.
 ```java
         String numero="4,56";
         String nuevoNum=numero.replace(',', '.');
