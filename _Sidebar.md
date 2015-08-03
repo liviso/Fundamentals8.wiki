@@ -40,10 +40,13 @@
 ### [Tarea 1] (./Tarea1)
 
 ### Lession6. Describing Objects and Classes
-* [Referencia de Objetos en Memoria](./Lession7)
-* [Almacenamiento de Arrays en Memoria](./Lession7)
+* [Referencia de Objetos en Memoria](./Lession6)
+* [Almacenamiento de Arrays en Memoria](./Lession6)
 
 ### Lession7. Manipulating and Formatting the Data in Your Program
+* [Concatenacion de Strings en Memoria](./Lession7)
+* [Metodos de la clase String](./Lession7)
+* [La clase StringBuilder](./Lession7)
 * [Constantes](./Lession7II)
 * [La Promoción](./Lession7II)
 * [Casteo Implícito](./Lession7II)
