@@ -1,6 +1,6 @@
 ### Encapsulación
 
-Algunos  de  los  beneficios  aportados  por  el  paradigma  de  orientación  a  objetos  (OO)  son:  flexibilidad  y  mantenimiento. Para  lograr esto, es necesario escribir las clases de una manera en particular. 
+Algunos  de  los  beneficios  aportados  por  el  paradigma  de  orientación  a  objetos  (OO)  son: flexibilidad  y  mantenimiento. Para lograr esto, es necesario escribir las clases de una manera en particular. 
  
 Mantener los atributos de los objetos como privados y proporcionar acceso a los mismos a través de métodos públicos (métodos de acceso). Proporcionando la protección de datos "sensibles". Facilidad y flexibilidad en el mantenimiento de las aplicaciones.
 
