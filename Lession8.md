@@ -123,7 +123,45 @@ Salida:
 Static block
 Hola Mundo
 ```
+
+Ventajas
+
+1.-Puedes ejecutar asignaciones a constantes y variables que requieran la ejecución de algún calculo sin la necesidad de crear una instancia.
+2.-Si el código que utilizas para inicializar una constante o variable estática causa excepciones, las puedes manejar en bloques try-catch sin la necesidad de usar métodos estáticos o de instancia.
+
 **Bloques de inicialización**
+
+Esta definido por un par de llaves ({}) colocado dentro de la clase, las instrucciones colocadas allí son ejecutadas inmediatamente después de la llamada a super() de nuestro constructor.
+
+Ejemplo
+
+``` java
+public class BloqueInicializacion {
+    double valPI=Math.PI;
+    double radio=5.3;   
+    
+    {
+        System.out.println("Curso Practico");
+    }
+    
+    public void calculoArea(){
+        double area=valPI*Math.pow(radio,2);       
+        System.out.println("Area del circulo: "+area);
+    }
+    
+    public static void main(String[] args) {
+        BloqueInicializacion bloque = new BloqueInicializacion();
+        bloque.calculoArea();
+    }
+}
+```
+
+Salida
+
+``` java
+Curso Practico
+Area del circulo: 88.24733763933729
+```
 
 **Métodos y variables estáticas en el API de Java**
 
@@ -165,4 +203,3 @@ Entre las principales ventajas de la herencia, se encuentra;
 * **Mantenimiento de las aplicaciones existentes**: Podemos crear una clase que herede a la primera, adquiriendo toda su funcionalidad y añadiendo la suya propia. 
 
 En POO, a la clase que va a ser heredada se le llama **superclase** o **clase base**, mientras que a la que hereda se le conoce como subclase o clase derivada.
-
