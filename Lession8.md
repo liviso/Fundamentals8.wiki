@@ -66,7 +66,27 @@ El siguiente código producen resultados equivalentes (iguales).
 
 ### Métodos y campos Estáticos
 
+**Usando variables estáticas**
+
 El modificador _static_ es aplicado a un método o a una variable. 
+Las variables estáticas no están asociadas a objetos concretos de la clase.
+
+Ejemplo:
+
+``` java
+public class AreaCirculo {
+    //Se declaran dos variables estáticas
+    static double valPI=Math.PI;
+    static double radio=5.3;
+    
+    public static void main (String []args){
+        //Se obtiene el área a partir de valPI y radio
+        double area=valPI*Math.pow(radio,2);
+        
+        System.out.println("Area del circulo: "+area);
+    }
+}
+```
 
 Los métodos estáticos no dependen de un objeto particular de la clase, se les puede invocar sin necesidad de crear objetos.
 
@@ -74,11 +94,9 @@ Los métodos de instancia pueden tener acceso a métodos o campos estáticos.
 
 Los métodos estáticos no pueden acceder a los métodos de instancia o campos. 
 
-Las variables estáticas no están asociadas a objetos concretos de la clase.
 
-Ejemplo.
 
-![](http://snag.gy/4GNnN.jpg) 
+ 
 
 **Métodos y variables estáticas en el API de Java**
 
@@ -120,8 +138,6 @@ Entre las principales ventajas de la herencia, se encuentra;
 * **Mantenimiento de las aplicaciones existentes**: Podemos crear una clase que herede a la primera, adquiriendo toda su funcionalidad y añadiendo la suya propia. 
 
 En POO, a la clase que va a ser heredada se le llama **superclase** o **clase base**, mientras que a la que hereda se le conoce como subclase o clase derivada.
-
-
 
 
 
