@@ -117,3 +117,19 @@ Al utilizar el operador new, se crean dos referencias a memoria diferentes, aunq
 **Operador Ternario**
 
 ![](http://snag.gy/6wfbu.jpg)
+
+Ventaja: Se puede utilizar en una sola línea
+``` java
+int numberOfGoals = 1;
+String s = (numberOfGoals==1 ? "goal" : "goals");      
+System.out.println("I scored " +numberOfGoals +" "+s );
+```
+Ventaja: Coloca la operación directamente dentro de una expresión
+
+``` java
+int numberOfGoals = 1;       
+System.out.println("I scored " +numberOfGoals +" "+(numberOfGoals==1 ? "goal" : "goals") );
+```
+
+Desventaja: Puede tener sólo dos resultados posibles
+![](http://snag.gy/TAXiL.jpg)
