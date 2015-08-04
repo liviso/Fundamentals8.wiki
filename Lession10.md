@@ -133,3 +133,15 @@ System.out.println("I scored " +numberOfGoals +" "+(numberOfGoals==1 ? "goal" : 
 
 Desventaja: Puede tener sólo dos resultados posibles
 ![](http://snag.gy/TAXiL.jpg)
+
+Ejercicio
+
+Usa el operador ternario, para resolver el siguiente ejercicio.
+
+``` java
+int x = 4, y = 9;
+if ((y / x) < 3){
+x += y;
+}
+else x *= y;
+```
