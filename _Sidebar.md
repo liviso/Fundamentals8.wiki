@@ -62,6 +62,9 @@
 * Herencia  
 
 ### Lession 9 Using Encapsulation
+*Convención de los Java Beans
+-Getters
+-Setters
 
 ### Lession 10 More on Conditionals
 
