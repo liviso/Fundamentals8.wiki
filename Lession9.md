@@ -1,6 +1,10 @@
 ### Encapsulación
 
+Algunos  de  los  beneficios  aportados  por  el  paradigma  de  orientación  a  objetos  (OO)  son:  flexibilidad  y  mantenimiento. Para  lograr esto, es necesario escribir las clases de una manera en particular. 
+ 
 Mantener los atributos de los objetos como privados y proporcionar acceso a los mismos a través de métodos públicos (métodos de acceso). Proporcionando la protección de datos "sensibles". Facilidad y flexibilidad en el mantenimiento de las aplicaciones.
+
+La clave para lograr esto es encapsular la lógica y el estado de la clase para que no pueda ser accedido de forma directa, y dejar de manera publica un set de métodos para poder interactuar con la clase.
 
 **Convención de los Java Beans**
 
