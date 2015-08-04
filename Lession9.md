@@ -69,6 +69,33 @@ public class Employee {
 }
 ```
 
+Clase Principal
+
+``` java
+public class UsaEmployee {
+    public static void main(String[] args) {
+              
+        Employee ramon= new Employee("Ramon Morales", 40_000, "RAMO941110MMCSNL04");
+        
+        System.out.println("Nombre empleado :: "+ramon.getNombre());
+        System.out.println("Su salario es :: "+ramon.getSalario());
+        
+        ramon.calculaSalarioNeto();
+        System.out.println("Su nuevo salario es :: "+ramon.getSalario());
+       
+        Employee rosa= new Employee();
+        rosa.setNombre("Rosa");
+        rosa.setSalario(1200);
+        rosa.setRfc("ROSA941110MMCSNL04");
+       
+        System.out.println("Nombre empleado: "+rosa.getNombre());
+        System.out.println("Su salario es: "+rosa.getSalario());
+        rosa.calculaSalarioNeto(rosa.getSalario());
+        System.out.println("Su nuevo salario es: "+rosa.getSalario());
+       
+    }  
+}
+```
 ### Herencia
 
 Podemos definir a la herencia como la capacidad de crear clases que adquieran de manera automática los miembro (atributos y métodos) de otras clases que ya existen, pudiendo al mismo tiempo añadir atributos y métodos propios.
