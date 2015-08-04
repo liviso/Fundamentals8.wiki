@@ -62,9 +62,9 @@
 * Herencia  
 
 ### Lession 9 Using Encapsulation
-*Convención de los Java Beans
-+ Método Get
-+ Método Set
+* Convención de los Java Beans
+  + Método Get
+  + Método Set
 
 ### Lession 10 More on Conditionals
 
