@@ -83,4 +83,29 @@ Resultado
 Same name.
 ```
 
-El operadar ==, compara las referencias en memoria. Name1, y name2 apuntan a la misma referencia "Fred Smith"
+El operadar ==, compara las referencias en memoria. Name1, y name2 apuntan a la misma referencia "Fred Smith".
+
+**Usando el operador new en la clase String**
+
+````java
+public class Employees {
+	  public String name1 = new String("Fred Smith");
+	  public String name2 = new String("Fred Smith");
+    
+	  public void areNamesEqual() {
+	      if (name1 == name2) {
+	        System.out.println("Same name.");
+  	    }
+	      else {
+  	      System.out.println("Different name.");
+	      }
+	    }
+  	}
+```
+Resultado 
+
+``` java 
+Different name.
+```
+
+Al utilizar el operador new, se crean dos referencias a memoria diferentes, aunque contengan el mismo valor.
