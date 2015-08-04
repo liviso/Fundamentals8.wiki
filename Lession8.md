@@ -88,15 +88,19 @@ public class AreaCirculo {
 }
 ```
 
+**Usando métodos estáticos**
+
+![](http://snag.gy/ty30v.jpg)
+
+¿Qué paso en el ejemplo anterior?
+
+Manda error porque la variable _radio_ no esta declarada como _static_ y se esta usando dentro de un contexto estático, es decir dentro de un método declarado como _static_.
+
+Para solucionar este problema se tiene que colocar _static_ a la variable radio.
+
+En el método principal, se esta llamando al método calcularArea, sin crear una instancia de clase. ¿Porque? 
+
 Los métodos estáticos no dependen de un objeto particular de la clase, se les puede invocar sin necesidad de crear objetos.
-
-Los métodos de instancia pueden tener acceso a métodos o campos estáticos.
-
-Los métodos estáticos no pueden acceder a los métodos de instancia o campos. 
-
-
-
- 
 
 **Métodos y variables estáticas en el API de Java**
 
