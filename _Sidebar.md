@@ -59,7 +59,8 @@
 * Argumentos y parámetros
 * Métodos con tipo retorno
 * Métodos y campos estáticos
-* Herencia  
+* Bloques Anónimos y bloques estáticos
+* Importaciones estáticas
 
 ### Lession 9 Using Encapsulation
 * Convención de los Java Beans
