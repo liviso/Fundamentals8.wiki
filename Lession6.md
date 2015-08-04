@@ -9,19 +9,6 @@
 **Componentes de una clase**
 ![](http://snag.gy/p4obY.jpg)
 
-### Programación Orientada a Objetos (POO)
-
-La programación orientada a objetos se puede definir como una técnica o estilo de programación que utiliza objetos como bloques esenciales de construcción. Los elementos básicos de la POO son: objetos, métodos y clases.
-
-En la POO objetos son los elementos principales de construcción, pero simplemente comprenderlos o usarlos dentro de un programa, no significa que se esté programando en un modo orientado a objetos. Los objetivos de esta modalidad de programación son el mejoramiento de la productividad del programador por medio del manejo de la complejidad del software a través del uso de clases y sus objetos asociados.
-
-Los objetos tienen propiedades como, tamaño, nombre, forma, color, y también tienen comportamientos.
-
-**Abstracción**
-
-La abstracción permite no preocuparse de los detalles accesorios, y generalizar y centrarse en los aspectos que permiten tener una visión global del problema.
-
-![](http://snag.gy/KzHKK.jpg)
 
 Modelo de Propiedades y Comportamientos
 
