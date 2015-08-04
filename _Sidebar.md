@@ -63,8 +63,8 @@
 
 ### Lession 9 Using Encapsulation
 *Convención de los Java Beans
--Getters
--Setters
++ Método Get
++ Método Set
 
 ### Lession 10 More on Conditionals
 
