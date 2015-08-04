@@ -102,6 +102,29 @@ En el método principal, se esta llamando al método calcularArea, sin crear una
 
 Los métodos estáticos no dependen de un objeto particular de la clase, se les puede invocar sin necesidad de crear objetos.
 
+**Bloques estáticos**
+
+Los bloques estáticos se ejecutan cuando una clase es cargada. 
+
+Ejemplo: 
+``` java
+public class BloquesEstaticos {
+    static {
+        System.out.println("Static block");
+    }
+
+     public static void main(String[] args) {
+         System.out.println("Hola Mundo");
+    }
+}
+```
+Salida:
+``` java
+Static block
+Hola Mundo
+```
+**Bloques de inicialización**
+
 **Métodos y variables estáticas en el API de Java**
 
 Las importaciones estáticas es una caracteristica incluida en java a partir de la versión 5.
@@ -142,6 +165,4 @@ Entre las principales ventajas de la herencia, se encuentra;
 * **Mantenimiento de las aplicaciones existentes**: Podemos crear una clase que herede a la primera, adquiriendo toda su funcionalidad y añadiendo la suya propia. 
 
 En POO, a la clase que va a ser heredada se le llama **superclase** o **clase base**, mientras que a la que hereda se le conoce como subclase o clase derivada.
-
-
 
