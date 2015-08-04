@@ -34,7 +34,7 @@ En Java, cada vez que un objeto es instanciado, esto se logra a tra
 * Puede existir más de un constructor. Esto se logra utilizando la sobrecarga de métodos. 
 * Al igual que no pueden existir dos métodos iguales, no pueden existir dos constructores iguales. 
 * No pueden ser: static, final ni abstract. 
-* Pueden contener en su definición como parámetro cualquier tipo primitivo, objeto, o incluso var‐args. 
+* Pueden contener en su definición como parámetro cualquier tipo primitivo, objeto, o  incluso var‐args. 
 
 Veamos el siguiente Ejemplo: 
 
