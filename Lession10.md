@@ -109,3 +109,11 @@ Different name.
 ```
 
 Al utilizar el operador new, se crean dos referencias a memoria diferentes, aunque contengan el mismo valor.
+
+**Operadores condicionales comunes**
+
+![](http://snag.gy/gxVAV.jpg)
+
+**Operador Ternario**
+
+![](http://snag.gy/6wfbu.jpg)
