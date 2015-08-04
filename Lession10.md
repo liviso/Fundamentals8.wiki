@@ -29,4 +29,4 @@ Resultado
 Same name.
 ```
 
-Si usaramos el operador ==, aunque las dos cadenas tengan el mismo nombre, la salida sera diferente, porque el operador ==, compara la referencia en memoria, y se estan declarando dos variables con distinta referencia en memoria, daria el mismo resultado solo si se realiza lo siguiente (s1=s2), de esta manera solo queda una referencia en meroria, y la otra es capturada por el Garbage Collector.
+Si usáramos el operador ==, aunque las dos cadenas tengan el mismo nombre, la salida sera diferente, porque el operador ==, compara la referencia en memoria, y se están declarando dos variables con distinta referencia en memoria, daría el mismo resultado solo si se realiza lo siguiente:  (s1=s2), de esta manera solo queda una referencia en memoria, y la otra es capturada por el Garbage Collector.
