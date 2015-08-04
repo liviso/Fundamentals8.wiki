@@ -64,6 +64,9 @@ El siguiente código producen resultados equivalentes (iguales).
 
 ![](http://snag.gy/FGlhz.jpg)
 
+
+
+
 ### Métodos y campos Estáticos
 
 **Usando variables estáticas**
