@@ -145,3 +145,9 @@ x += y;
 }
 else x *= y;
 ```
+
+### Sentencia Switch
+
+Sintaxis
+
+![](http://snag.gy/PUZpc.jpg)
