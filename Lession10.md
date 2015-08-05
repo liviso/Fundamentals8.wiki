@@ -148,6 +148,9 @@ else x *= y;
 
 ### Sentencia Switch
 
+Una manera de simular el  uso de múltiples  else if es la sentencia  switch. 
+Básicamente,  cuando  tengan  que  verificar  una  variable  por  algunos  val ores  en  concreto,  lo  mejor  es  utilizar  switch
+
 Sintaxis
 
 ![](http://snag.gy/PUZpc.jpg)
