@@ -68,5 +68,9 @@
   + Método Set
 
 ### Lession 10 More on Conditionals
+* Método equals
+* Método equalsIgnoreCase
+* Operador Ternario
+* Sentencia switch-case
 
 ### Working with Arrays, Loops, and Dates
