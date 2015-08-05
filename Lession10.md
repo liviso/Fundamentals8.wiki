@@ -158,6 +158,39 @@ Sintaxis
 * Solo se puede comparar contra un valor, no contra un rango (>,<, >=, <=, no están permitidos).
 * La sentencia break es opcional, pero si no se especifica, se seguirán ejecutando las lineas inferiores hasta toparse con otro break o terminar la sentencia switch.
 * No puede haber dos case que comparen el mismo valor.
+
 *Se pueden combinar varios case sucesivamente ( ejemplo: case 3: case 4: ) puede calificar con cualquiera de los valores, y solo es necesario que califique para 1.
 * La sentencia default se ejecuta si no calificó ningún case . Esta no necesita estar al final.
 * Por más que se ejecute default, si no se especifica un break, y hay más sentencias debajo de esta, se ejecutarán como un case normal. 
+
+A partir de Java 7 podemos usar un switch para seleccionar entre diferentes posibles cadenas de caracteres.
+
+Ejemplo
+
+``` java 
+public String procesarDia(String dia)
+{
+   String ret = null;
+   switch (dia)
+   {
+      case "Lunes":
+         ret = "Comienza la semana";
+         break;
+      case "Martes":
+      case "Miercoles":
+      case "Jueves":
+         ret = "Mitad de semana";
+         break;
+      case "Viernes":
+         ret = "Finaliza la semana laboral";
+         break;
+      case "Sabado":
+      case "Domingo":
+         ret = "Fin de semana";
+         break;
+      default:
+         throw new IllegalArgumentException("Dia incorrecto: "+dia);          
+   }
+   return ret;
+}
+```
