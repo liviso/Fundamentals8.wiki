@@ -74,3 +74,7 @@
 * Sentencia switch-case
 
 ### Working with Arrays, Loops, and Dates
+* LocalDate
+* LocalDateTime
+* LocalTime
+* ZonedDateTime
