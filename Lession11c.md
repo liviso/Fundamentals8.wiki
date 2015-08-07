@@ -45,3 +45,11 @@ yearlySales[3][3] = 2000;
 Dando como resultado la siguiente imagen:
 
 ![](http://snag.gy/CkejQ.jpg)
+
+Veamos un ejemplo utilizando un arreglo de una sola dimensión.
+
+Programa que calcula la suma de todos los números almacenados en un array de enteros, mostrando además el número mayor y el número menor. 
+
+``` java
+
+```
