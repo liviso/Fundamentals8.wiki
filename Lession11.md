@@ -30,3 +30,22 @@ La API de Java tiene un paquete java.time que ofrece muchas opciones para trabaj
 * toString - (HH:mm:ss:SSSS)
 * No inclute Date 
 * Se representa como hora:minuto:segundo:nanosegundo
+
+**Trabajando con Diferentes Calendarios**
+
+El calendario predeterminado se basa en el calendario gregoriano. Si necesita fechas de tipo no gregorianos:
+
+Utilizar las clases de java.time.chrono
+
+Ejemplo. Convertir de LocalDate a JapaneseDate.
+
+``` java
+LocalDate myDate =  LocalDate.now();
+JapaneseDate jDate = JapaneseDate.from(mydate);
+System.out.println("Japanese date: "+ jDate);
+```
+Salida
+
+Japanise Date. Japanese Heisei 26-01-16
+
+
