@@ -31,6 +31,18 @@ La API de Java tiene un paquete java.time que ofrece muchas opciones para trabaj
 * No inclute Date 
 * Se representa como hora:minuto:segundo:nanosegundo
 
+**Formato de Fechas**
+
+El siguiente ejemplo muestra la fecha del día, con un formato especifico dd/MM/YYYY.
+
+``` java
+DateTimeFormatter formatter= DateTimeFormatter.ofPattern("dd/MM/YYYY");
+LocalDate date1= LocalDate.now();
+String formattedDate=date1.format(formatter);
+System.out.println(formattedDate);
+```
+
+
 **Trabajando con Diferentes Calendarios**
 
 El calendario predeterminado se basa en el calendario gregoriano. Si necesita fechas de tipo no gregorianos:
@@ -47,5 +59,4 @@ System.out.println("Japanese date: "+ jDate);
 Salida
 
 Japanise Date. Japanese Heisei 26-01-16
-
 
