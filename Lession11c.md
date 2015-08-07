@@ -42,6 +42,6 @@ yearlySales[1][0] = 1000;
 yearlySales[3][3] = 2000;
 ```
 
-Dando como reultado la siguiente imagen:
+Dando como resultado la siguiente imagen:
 
 ![](http://snag.gy/CkejQ.jpg)
