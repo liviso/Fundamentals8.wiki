@@ -95,6 +95,18 @@ Qúe tiempo es ahora? 00:40:07.644
 23:25
 ```
 
+**LocalDateTime**
+
+``` java
+LocalDateTime meeting=LocalDateTime.now();
+System.out.println(meeting);
+```
+
+Salida
+``` java
+2015-08-06T23:29:35.438
+```
+
 **Trabajando con Diferentes Calendarios**
 
 El calendario predeterminado se basa en el calendario gregoriano. Si necesita fechas de tipo no gregorianos:
