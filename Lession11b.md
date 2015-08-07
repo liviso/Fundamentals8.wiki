@@ -42,8 +42,8 @@ Hola: olivia
 ### ¿Cómo pasamos los argumentos mediante la linea de comandos?
 
 Requerimientos:
-* Configurar la variable de entorno JAVA_HOME 
-* Configurar la variable CLASSPATH
+* [Configurar la variable de entorno JAVA_HOME](./Practice1)
+* [Configurar la variable CLASSPATH](./Practice1)
 
 1.- Crear una clase java en el escritorio con el nombre Test.java
 
