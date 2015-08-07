@@ -107,6 +107,28 @@ Salida
 2015-08-06T23:29:35.438
 ```
 
+**ZonedDateTime**
+
+``` java
+Clock clock = Clock.systemUTC();
+        
+ZonedDateTime zoneDateTime=ZonedDateTime.now();
+ZonedDateTime zonedDateTimeClock=ZonedDateTime.now(clock);
+ZonedDateTime zoneDateTimeZone=ZonedDateTime.now(ZoneId.of("America/Mexico_City"));
+   
+System.out.println(zoneDateTime);
+System.out.println(zonedDateTimeClock);
+System.out.println(zoneDateTimeZone);
+````
+
+Resultado
+
+``` java
+2015-08-07T00:03:47.808-05:00[America/Mexico_City]
+2015-08-07T05:03:47.906Z
+2015-08-07T00:03:47.906-05:00[America/Mexico_City]
+```
+
 **Trabajando con Diferentes Calendarios**
 
 El calendario predeterminado se basa en el calendario gregoriano. Si necesita fechas de tipo no gregorianos:
