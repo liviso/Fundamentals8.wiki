@@ -8,9 +8,9 @@ Por ejemplo, en la siguiente imagen, la semana 1 seria el indice 0 y la semana 4
 
 ¿Cómo se declara un arreglo de dos dimensiones?
 
-Sintaxis:
-
 ```java
+Sintaxis
+
 type [][] array_identifier;
 
 Ejemplo
