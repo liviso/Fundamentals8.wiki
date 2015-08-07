@@ -49,7 +49,7 @@ public static void main(String[] args) {
     LocalDate now, bDate;
     now = LocalDate.now();
     out.println("Fecha: " + now);
-    bDate = LocalDate.of(1994, 11, 10); // Java's Birthday
+    bDate = LocalDate.of(1994, 11, 10);
     out.println("Mi cumpleaños : " + bDate);
     out.println("La fecha de mi cumpleaños ya paso? " + bDate.isBefore(now));
     out.println("Fue un año bisiesto? " + bDate.isLeapYear());
@@ -70,6 +70,29 @@ La fecha de mi cumpleaños ya paso? true
 Fue un año bisiesto? false
 Fue el dia: THURSDAY
 Next Monday date: 10/08/2015
+```
+
+**LocalTime**
+
+``` java
+public static void main(String[] args) {
+LocalTime now = LocalTime.now();
+LocalTime nowPlus=now.plusHours(1).plusMinutes(15);
+        
+System.out.println("Ahora es: "+now);
+System.out.println("Qúe tiempo es ahora? "+nowPlus);
+        
+LocalTime nowHrsMins=now.truncatedTo(MINUTES);
+System.out.println(nowHrsMins);
+    }
+```
+
+Salida:
+
+``` java
+Ahora es: 23:25:07.644
+Qúe tiempo es ahora? 00:40:07.644
+23:25
 ```
 
 **Trabajando con Diferentes Calendarios**
