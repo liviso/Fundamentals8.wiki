@@ -30,3 +30,18 @@ yearlySales = new int[5][4];
 ```
 
 ![](http://snag.gy/Zczru.jpg)
+
+¿Como agregar datos, al arreglo ya declarado?
+
+``` java
+int[][] yearlySales = new int[5][4];
+yearlySales[0][0] = 1000;
+yearlySales[0][1] = 1500;
+yearlySales[0][2] = 1800;
+yearlySales[1][0] = 1000;
+yearlySales[3][3] = 2000;
+```
+
+Dando como reultado la siguiente imagen:
+
+![](http://snag.gy/CkejQ.jpg)
