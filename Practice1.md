@@ -27,6 +27,10 @@
 
 ### Configurar la variable de entorno CLASSPATH
 
+Esta variable debe contener las direcciones de los directorios donde se encuentran las clases (.class) que van a ser utilizadas por las aplicaciones que vamos a desarrollar. Como mínimo, debe indicarse la dirección ".", la cual hace referencia al directorio actual (aquél desde el que se ejecutan los comandos del JDK). La ubicación de las clases del Java SE se encuentra ya predeterminada, por lo que no es necesario indicarla en la variable. 
+
+Para cualquier otro conjunto de clases, se deberá indicar en esta variable la dirección del directorio base donde están conteidos los paquetes con las clases a utilizarlo, en el caso de que el conjunto de clases estén comprimidos en un archivo .jar. 
+
 1.- Crear una nueva variable del sistema, con el nombre CLASSPATH. 
 
 ![](http://snag.gy/6X4mv.jpg)
