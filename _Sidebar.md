@@ -73,7 +73,7 @@
 * Operador Ternario
 * Sentencia switch-case
 
-### Working with Arrays, Loops, and Dates
+### Lession 11 Working with Arrays, Loops, and Dates
 * LocalDate
 * LocalDateTime
 * LocalTime
