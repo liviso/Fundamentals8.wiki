@@ -17,3 +17,16 @@ Ejemplo
 
 int [][] yearlySales;
 ```
+
+Instancear un arreglo de dos dimensiones
+
+``` java
+Sintaxis
+array_identifier = new type [number_of_arrays] [length];
+
+Ejemplo
+yearlySales = new int[5][4];
+//Donde la variable yearlySales ya fue declarada
+```
+
+![](http://snag.gy/Zczru.jpg)
