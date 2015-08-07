@@ -25,6 +25,18 @@
 9. Abrir una terminal como administrador y escribir "java -version"
 ![](http://snag.gy/Yi6xS.jpg)
 
+### Configurar la variable de entorno CLASSPATH
+
+1.- Crear una nueva variable del sistema, con el nombre CLASSPATH. 
+
+![](http://snag.gy/6X4mv.jpg)
+
+Pulsa el botón "Aceptar".
+
+Veamos una funcionalidad de configurar la variable CLASSPATH.
+
+![](http://snag.gy/j1QAt.jpg)
+
 ### Mi primer Programa
 1. Crear una Carpeta con el nombre "Lession 2", y crear un archivo java con el nombre "HelloWorld"
 2. Crear la siguiente Estructura
