@@ -42,6 +42,35 @@ String formattedDate=date1.format(formatter);
 System.out.println(formattedDate);
 ```
 
+Con el siguiente ejemplo hacemos uso de algunos métodos con los que cuenta la clase LocalDate.
+
+``` java
+public static void main(String[] args) {
+    LocalDate now, bDate;
+    now = LocalDate.now();
+    out.println("Fecha: " + now);
+    bDate = LocalDate.of(1994, 11, 10); // Java's Birthday
+    out.println("Mi cumpleaños : " + bDate);
+    out.println("La fecha de mi cumpleaños ya paso? " + bDate.isBefore(now));
+    out.println("Fue un año bisiesto? " + bDate.isLeapYear());
+    out.println("Fue el dia: " + bDate.getDayOfWeek());
+
+    DateTimeFormatter formatter= DateTimeFormatter.ofPattern("dd/MM/YYYY");
+    String day=(now.with(next(MONDAY)).format(formatter));
+    out.println("Next Monday date: " + day);
+  }
+```
+
+Salida
+
+``` java
+Fecha: 2015-08-06
+Mi cumpleaños : 1994-11-10
+La fecha de mi cumpleaños ya paso? true
+Fue un año bisiesto? false
+Fue el dia: THURSDAY
+Next Monday date: 10/08/2015
+```
 
 **Trabajando con Diferentes Calendarios**
 
@@ -59,4 +88,3 @@ System.out.println("Japanese date: "+ jDate);
 Salida
 
 Japanise Date. Japanese Heisei 26-01-16
-
