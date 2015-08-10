@@ -52,3 +52,87 @@ Por ejemplo la clase Trousers (Pantalones), puede mandar llamar al método displ
 
 Ahora vamos a crear nuestra clase base, es decir la superclase.
 
+``` java 
+package lession12.herencia;
+
+public class Clothing {
+    private int itemID;
+    private String desc;
+    private char colorCode;
+    private double price;
+
+    public Clothing() {
+    }
+
+    public Clothing(int itemID, String desc, char colorCode, double price) {
+        this.itemID = itemID;
+        this.desc = desc;
+        this.colorCode = colorCode;
+        this.price = price;
+    }
+
+    public int getItemID() {
+        return itemID;
+    }
+
+    public void setItemID(int itemID) {
+        this.itemID = itemID;
+    }
+
+    public String getDesc() {
+        return desc;
+    }
+
+    public void setDesc(String desc) {
+        this.desc = desc;
+    }
+
+    public char getColorCode() {
+        return colorCode;
+    }
+
+    public void setColorCode(char colorCode) {
+        this.colorCode = colorCode;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+}
+```
+
+Ahora vamos a crear la clase Shirt, ya esta extiende de Clothing.
+
+``` java
+package lession12.herencia;
+
+public class Shirt extends Clothing{
+    private char fit='U';
+
+    public Shirt(int itemID, String desc, char colorCode, double price, char fit) {
+        super(itemID, desc, colorCode, price);
+        
+        this.fit=fit;
+    }
+    
+    public char getFit(){
+        return fit;
+    }
+    
+    public void setFit(char fit){
+        this.fit=fit;
+    }
+}
+```
+
+Con la palabra clave **extends**, permite a la clase Camisa a heredar todos los miembros de la clase de Ropa.
+
+* **Super**: Refiere a la superclase, es decir a la clase (Clothing) - Ropa, se utiliza para invocar al constructor de la superclase.
+
+Mediante el uso de esta técnica, el constructor de la superclase puede ser invocado para establecer todos los atributos comunes de el objeto que se construyen.
+
+* **This**: Se refiere a la instancia del objeto actual. El único atributo adicional que tiene la camisa es el atributo _fit_, y ​​se establece después de la invocación del constructor de la superclase. Aunque la palabra clave this no es realmente necesario aquí (no hay ningún campo en forma en la superclase), es una buena práctica de programación, ya que hace el código más legible.
