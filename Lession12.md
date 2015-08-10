@@ -18,7 +18,7 @@ En POO, a la clase que va a ser heredada se le llama superclase o clase base, mi
 
 _Reglas_
 
-* En Java no está permitida la gerencia múltiple, es decir, usa subclase no puede heredar más de una clase.
+* En Java no está permitida la herencia múltiple, es decir, usa subclase no puede heredar más de una clase.
 * Si es posible un herencia multinivel, es decir, A puede ser heredada por B y C puede heredar de B
 * Una clase puede ser heredada por varias clases.
 
