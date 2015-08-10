@@ -114,7 +114,7 @@ Al utilizar el operador new, se crean dos referencias a memoria diferentes, aunq
 
 ![](http://snag.gy/gxVAV.jpg)
 
-**Operador Ternario**
+### **Operador Ternario**
 
 ![](http://snag.gy/6wfbu.jpg)
 
