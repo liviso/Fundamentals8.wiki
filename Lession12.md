@@ -181,3 +181,9 @@ Una subclase implementa a ciertos métodos que ya fueros definidos en la impleme
 
 **Modificadores de Acceso**
 
+| Modificador | Misma Clase | Mismo Paquete | Subclase | Universo |
+|---|---|---|---|---|---|---|---|
+|private  | si | | | |
+|default| si  | | | |      
+|protected| si  | si | | |      
+|public| si | si | si | si |
