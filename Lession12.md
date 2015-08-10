@@ -29,3 +29,11 @@ _Reglas_
 La herencia entre dos clases establece una relación entre las mismas de tipo "Es un", lo que significa que un objeto de una subclase también "es un" objeto de la superclase.
 
 Por ejemplo Vehículo es la superclase de Coche, por lo que un Coche "es un" Vehículo. De la misma forma, Animal es la superclase de Mamífero y está a su vez es superclase de León, esto nos lleva a que un León "es un" mamífero y "es un" animal.
+
+Ejemplo
+
+Tenemos una representación de una tabla con la clase Shirt y Troursers, se encuentran totalmente encapsuladas para que solo puedan ser accedidas por medio de los métodos get y set, observamos que ambas clases ocupan muchos de los mismos métodos, esto puede dar lugar a la duplicación de código, por lo que el mantenimiento y la expansión de código, es muy propenso a errores.
+
+![](http://snag.gy/8gCvK.jpg)
+
+
