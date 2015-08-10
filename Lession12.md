@@ -235,4 +235,21 @@ Sintaxis
 objeto instanceof clase
 ```
 
+Ejemplo
+
+``` java
+class TestHorse {
+
+    public static void main(String[] args) {
+        Horse h = new Horse();
+
+        Animal horse = new Horse();
+        if (horse instanceof Animal) {
+            System.out.println("horse pertenece a la clase Animal");
+        } else {
+            System.out.println("horse no pertenece a la clase Animal");
+        }
+    }
+}
+```
 El polimorfismo nos permite tratar una subclase como si fuera una clase del tipo de su superclase. La contrapartida de esto es que solo se podrán llamar a los atributos que se encuentren disponibles para el tipo de clase declarada.
