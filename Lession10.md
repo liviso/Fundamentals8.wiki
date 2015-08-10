@@ -159,7 +159,7 @@ Sintaxis
 * La sentencia break es opcional, pero si no se especifica, se seguirán ejecutando las lineas inferiores hasta toparse con otro break o terminar la sentencia switch.
 * No puede haber dos case que comparen el mismo valor.
 
-*Se pueden combinar varios case sucesivamente ( ejemplo: case 3: case 4: ) puede calificar con cualquiera de los valores, y solo es necesario que califique para 1.
+* Se pueden combinar varios case sucesivamente ( ejemplo: case 3: case 4: ) puede calificar con cualquiera de los valores, y solo es necesario que califique para 1.
 * La sentencia default se ejecuta si no calificó ningún case . Esta no necesita estar al final.
 * Por más que se ejecute default, si no se especifica un break, y hay más sentencias debajo de esta, se ejecutarán como un case normal. 
 
