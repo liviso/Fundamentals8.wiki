@@ -142,3 +142,17 @@ super();
 _**Cualquier llamada a super() siempre debe ir en la primer linea de cualquier constructor de la superclase. **_
 
 * **This**: Se refiere a la instancia del objeto actual. El único atributo adicional que tiene la camisa es el atributo _fit_, y ​​se establece después de la invocación del constructor de la superclase. Aunque la palabra clave this no es realmente necesario aquí (no hay ningún campo en forma en la superclase), es una buena práctica de programación, ya que hace el código más legible.
+
+Si se desea invocar a otro de los constructores de su misma clase, se debe utilizar la palabra reservada this en vez de super, siendo el constructor invocado el qué concluirá la llamada al constructor de la superclase. 
+
+Ejemplo:
+
+``` java
+public Clothing(int itemID, String desc, char colorCode, double price) {
+this();
+this.itemID = itemID;
+this.desc = desc;
+this.colorCode = colorCode;
+this.price = price;      
+}
+```
