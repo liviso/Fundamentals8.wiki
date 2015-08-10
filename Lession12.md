@@ -264,3 +264,15 @@ El polimorfismo nos permite tratar una subclase como si fuera una clase del tipo
 ![](http://snag.gy/BPoLR.jpg)
 
 Una característica muy importante de Java es la capacidad de utilizar no sólo la propia clase pero si cualquier superclase de la clase como su tipo de referencia. En el ejemplo mostrado en la diapositiva, puede referirse tanto a un objeto Shirt y Trouser un objeto con una referencia de Clothing.
+
+**Aplicando Polimorfismo**
+
+![](http://snag.gy/KEQtN.jpg)
+
+El método puede ser implementado con distintos tipos de objeto, Shirt, Trourers o Socks.
+
+**Métodos de acceso, utilizando una referencia de una superclase**
+
+![](http://snag.gy/OxWgj.jpg)
+
+El uso de un tipo de referencia de Cloting, no permite al acceso al método getFit o getGender
