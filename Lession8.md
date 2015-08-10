@@ -78,7 +78,7 @@ El siguiente código producen resultados equivalentes (iguales).
 ![](http://snag.gy/FGlhz.jpg)
 
 
-[Ejercicio 8.1](https://github.com/liviso/Fundamentals8/wiki/Ejercicicio-8.1)
+[Ejercicio 8.1](./Ejercicio8)
 
 ### Métodos y campos Estáticos
 
