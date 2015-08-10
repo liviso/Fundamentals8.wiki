@@ -71,6 +71,13 @@ public class Clothing {
         this.price = price;
     }
 
+    public void display(){
+        System.out.println("Item description: "+getDesc());
+        System.out.println("\tID: "+getItemID());
+        System.out.println("Precio: "+getPrice());
+        System.out.println("\tPrice: "+getPrice());
+    }
+
     public int getItemID() {
         return itemID;
     }
@@ -167,3 +174,10 @@ this.price = price;
 Llamando al constructor con this()
 
 ![](http://snag.gy/2kAOK.jpg)
+
+### Sobrescritura de Métodos
+
+Una subclase implementa a ciertos métodos que ya fueros definidos en la implementación de la superclase. 
+
+**Modificadores de Acceso**
+
