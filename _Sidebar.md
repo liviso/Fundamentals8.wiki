@@ -53,30 +53,30 @@
 * [Casteo Explicito](./Lession7II)
 
 ### Lession 8 Creating and Using Methods
-* Métodos
-* Convenciones de métodos
-* El método constructor
-* Argumentos y parámetros
-* Métodos con tipo retorno
-* Métodos y campos estáticos
-* Bloques Anónimos y bloques estáticos
-* Importaciones estáticas
+* [Métodos](.Lession8)
+* [Convenciones de métodos](.Lession8)
+* [El método constructor](.Lession8)
+* [Argumentos y parámetros](.Lession8)
+* [Métodos con tipo retorno](.Lession8)
+* [Métodos y campos estáticos](.Lession8)
+* [Bloques Anónimos y bloques estáticos](.Lession8)
+* [Importaciones estáticas](.Lession8)
 
 ### Lession 9 Using Encapsulation
-* Convención de los Java Beans
-  + Método Get
-  + Método Set
+* [Convención de los Java Beans](.Lession9)
+  + [Método Get](.Lession9)
+  + [Método Set](.Lession9)
 
 ### Lession 10 More on Conditionals
-* Método equals
-* Método equalsIgnoreCase
-* Operador Ternario
-* Sentencia switch-case
+* [Método equals](.Lession10)
+* [Método equalsIgnoreCase](.Lession10)
+* [Operador Ternario](.Lession10)
+* [Sentencia switch-case](.Lession10)
 
 ### Lession 11 Working with Arrays, Loops, and Dates
-* LocalDate
-* LocalDateTime
-* LocalTime
-* ZonedDateTime
-* Parseo del array args []
-* Arreglos de dos dimensiones
+* [LocalDate]
+* [LocalDateTime]
+* [LocalTime]
+* [ZonedDateTime]
+* [Parseo del array args []]
+* [Arreglos de dos dimensiones]
