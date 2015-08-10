@@ -36,6 +36,10 @@ Tenemos una representación de una tabla con la clase Shirt y Troursers, se encu
 
 ![](http://snag.gy/8gCvK.jpg)
 
+### Relación "Tiene un"
+
+Indica que una clase A tiene una variable de instancia que contiene una referencia a B.
+
 **Duplicación de código**
 
 ![](http://snag.gy/s9bYO.jpg)
@@ -187,3 +191,48 @@ Una subclase implementa a ciertos métodos que ya fueros definidos en la impleme
 |default| si  | | | |      
 |protected| si  | si | | |      
 |public| si | si | si | si |
+
+Cada vez que una clase hereda un método de su superclase, existe la posibilidad de sobrescribir el método (a menos que este haya sido declarado con el modificador de no acceso final). El beneficio de la sobrescritura es la habilidad de definir comportamiento particular para una clase especifica.
+
+Características
+
+* La lista de argumentos debe ser exactamente igual que el método a sobrescribir.
+* El valor de retorno debe ser del mismo tipo, o subtipo.
+* El modificador de acceso no puede ser más restrictivo que el del método a sobrescribir.
+* El modificador de acceso puede ser menos restrictivo que el método a sobrescribir.
+* No es posible sobrescribir un método que haya sido declarado como static.
+* Si un método no puede ser heredado, no puede ser sobrescrito.
+
+**¿Qué pasa en tiempo de ejecución?**
+
+![](http://snag.gy/m02bR.jpg)
+
+Si el método display se encuentra sobrescrito en la clase Shirt lo ejecuta, pero si solo existe en la super clase Clothing, ejecutara el método de esta clase.
+
+### Sobrecarga
+
+La sobrecarga de métodos permite utilizar el mismo nombre de un método, el cual toma una cantidad y/o tipo de parámetros diferentes.
+
+Las reglas para la sobrecarga son:
+
+* Debe de modificarse la lista de parámetros.
+* Puede modificar el tipo de valor de retorno.
+* Puede cambiar el modificador de acceso.
+* Pueden ser sobrecargados en la misma clase, o en una subclase.
+
+Básicamente un método sobrecargado no es más que un método completamente diferente, pero que utiliza un nombre que ya existe. 
+
+Para invocar un método sobrecargado, es necesario especificar los parámetros del tipo esperado según el método que queramos invocar. 
+
+
+### Método instanceof 
+
+Cuando utilizamos herencia, a veces en necesario saber si un objeto pertenece a una clase en concreto. Para realizar esto utilizaremos el operador instanceof, este devuelve un boolean, siendo true en caso de que pertenezca a dicha clase, falso en caso contrario.
+
+Sintaxis
+
+``` java
+objeto instanceof clase
+```
+
+El polimorfismo nos permite tratar una subclase como si fuera una clase del tipo de su superclase. La contrapartida de esto es que solo se podrán llamar a los atributos que se encuentren disponibles para el tipo de clase declarada.
