@@ -168,29 +168,34 @@ A partir de Java 7 podemos usar un switch para seleccionar entre diferentes posi
 Ejemplo
 
 ``` java 
-public String procesarDia(String dia)
-{
-   String ret = null;
-   switch (dia)
-   {
-      case "Lunes":
-         ret = "Comienza la semana";
-         break;
-      case "Martes":
-      case "Miercoles":
-      case "Jueves":
-         ret = "Mitad de semana";
-         break;
-      case "Viernes":
-         ret = "Finaliza la semana laboral";
-         break;
-      case "Sabado":
-      case "Domingo":
-         ret = "Fin de semana";
-         break;
-      default:
-         throw new IllegalArgumentException("Dia incorrecto: "+dia);          
-   }
-   return ret;
-}
+ int month = 11;
+
+        boolean isLeapYear = true;
+
+        switch (month) {
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                System.out.println("31 days in the month.");
+                break;
+            case 2:
+                if (!isLeapYear) {
+                    System.out.println("28 days in the month.");
+                } else {
+                    System.out.println("29 days in the month.");
+                }
+                break;
+            case 4:
+            case 6:
+            case 9:
+            case 11:
+                System.out.println("30 days in the month.");
+                break;
+            default:
+                System.out.println("Invalid month.");
+        }
 ```
