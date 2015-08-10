@@ -111,8 +111,11 @@ Ahora vamos a crear la clase Shirt, ya esta extiende de Clothing.
 package lession12.herencia;
 
 public class Shirt extends Clothing{
-    private char fit='U';
+    private char fit;
 
+    public Shirt() {
+        
+    }
     public Shirt(int itemID, String desc, char colorCode, double price, char fit) {
         super(itemID, desc, colorCode, price);
         
