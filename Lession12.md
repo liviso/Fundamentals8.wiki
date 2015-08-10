@@ -36,4 +36,19 @@ Tenemos una representación de una tabla con la clase Shirt y Troursers, se encu
 
 ![](http://snag.gy/8gCvK.jpg)
 
+**Duplicación de código**
+
+![](http://snag.gy/s9bYO.jpg)
+
+Se decidió añadir un tercer elemento, un par de calcetines, un pantalón y una camisa, así se puede encontrar una mayor duplicidad del código.
+
+**¿Cómo quedaría el diagrama de clases reduciendo código? **
+
+Respuesta: Implementando la Herencia. Nuestro diagrama quedaría de la siguiente forma: 
+
+![](http://snag.gy/HY275.jpg)
+
+Por ejemplo la clase Trousers (Pantalones), puede mandar llamar al método display(), que se encuentra en la clase Clothes (ropa), ya que se esta heredando.
+
+Ahora vamos a crear nuestra clase base, es decir la superclase.
 
