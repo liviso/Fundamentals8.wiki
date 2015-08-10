@@ -225,33 +225,7 @@ Básicamente un método sobrecargado no es más que un método completamente dif
 Para invocar un método sobrecargado, es necesario especificar los parámetros del tipo esperado según el método que queramos invocar. 
 
 
-### Método instanceof 
 
-Cuando utilizamos herencia, a veces en necesario saber si un objeto pertenece a una clase en concreto. Para realizar esto utilizaremos el operador instanceof, este devuelve un boolean, siendo true en caso de que pertenezca a dicha clase, falso en caso contrario.
-
-Sintaxis
-
-``` java
-objeto instanceof clase
-```
-
-Ejemplo
-
-``` java
-class TestHorse {
-
-    public static void main(String[] args) {
-        Horse h = new Horse();
-
-        Animal horse = new Horse();
-        if (horse instanceof Animal) {
-            System.out.println("horse pertenece a la clase Animal");
-        } else {
-            System.out.println("horse no pertenece a la clase Animal");
-        }
-    }
-}
-```
 
 Para usar herencia siempre hay que hacer la relación "es un" (is-a). Veamos algunos ejemplos:
 
@@ -284,3 +258,31 @@ El uso de un tipo de referencia de Cloting, no permite al acceso al método getF
 Teniendo en cuenta que una superclase no puede tener acceso a todos los métodos del objeto que hace referencia, _¿cómo se puede acceder a esos métodos?_ La respuesta es que puede hacerlo mediante la sustitución de la referencia superclase con:
 
 * Una referencia que es el mismo tipo que el objeto. El código de este ejemplo muestra una referencia Clothing siendo arrojado a una referencia Trousers para acceder al método GetFIT, que no es accesible a través de la referencia de la ropa, por eso se dice que se realiza un casting.
+
+### Método instanceof 
+
+Cuando utilizamos herencia, a veces en necesario saber si un objeto pertenece a una clase en concreto. Para realizar esto utilizaremos el operador instanceof, este devuelve un boolean, siendo true en caso de que pertenezca a dicha clase, falso en caso contrario.
+
+Sintaxis
+
+``` java
+objeto instanceof clase
+```
+
+Ejemplo
+
+``` java
+class TestHorse {
+
+    public static void main(String[] args) {
+        Horse h = new Horse();
+
+        Animal horse = new Horse();
+        if (horse instanceof Animal) {
+            System.out.println("horse pertenece a la clase Animal");
+        } else {
+            System.out.println("horse no pertenece a la clase Animal");
+        }
+    }
+}
+```
