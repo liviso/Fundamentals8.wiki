@@ -27,11 +27,11 @@ El constructor de una clase es un método "especial" a través de la cual podrem
 
 En Java, cada vez que un objeto es instanciado, esto se logra a través de un constructor, el cual fue invocado co un  new. 
  
-* Toda clase tiene al menos un constructor. Si este no se especifica, existe un constructor implícito. 
+* Toda clase tiene al menos un constructor. Si este no se especifica, existe un         constructor implícito. 
 * Si se especifica explícitamente al menos un constructor, el constructor implícito deja de existir. 
-* Un constructor se define como un método, con la salvedad de que jamás puede devolver ningún parámetro. 
+* Un constructor se define como un método, con la salvedad de que jamás puede       devolver ningún parámetro. 
 * El nombre del método debe de ser siempre igual al de la clase. 
-* Puede existir más de un constructor. Esto se logra utilizando la sobrecarga de métodos. 
+* Puede existir más de un constructor. Esto se logra utilizando la sobrecarga de       métodos. 
 * Al igual que no pueden existir dos métodos iguales, no pueden existir dos constructores iguales. 
 * No pueden ser: static, final ni abstract. 
 * Pueden contener en su definición como parámetro cualquier tipo primitivo, objeto, o  incluso var‐args. 
