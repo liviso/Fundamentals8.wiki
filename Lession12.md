@@ -142,7 +142,7 @@ Si en vez de llamar al constructor con parámetros quisiéramos invocar al const
 
 super();
 
-_**Cualquier llamada a super() siempre debe ir en la primer linea de cualquier constructor de la superclase. **_
+_**Cualquier llamada a super() siempre debe ir en la primer linea de cualquier constructor de la superclase.**_
 
 * **This**: Se refiere a la instancia del objeto actual. El único atributo adicional que tiene la camisa es el atributo _fit_, y ​​se establece después de la invocación del constructor de la superclase. Aunque la palabra clave this no es realmente necesario aquí (no hay ningún campo en forma en la superclase), es una buena práctica de programación, ya que hace el código más legible.
 
@@ -159,3 +159,11 @@ this.colorCode = colorCode;
 this.price = price;      
 }
 ```
+
+**Llamando a los constructores**
+
+![](http://snag.gy/47mw2.jpg)
+
+Llamando al constructor con this()
+
+![](http://snag.gy/2kAOK.jpg)
