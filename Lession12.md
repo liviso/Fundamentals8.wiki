@@ -252,4 +252,15 @@ class TestHorse {
     }
 }
 ```
+
+Para usar herencia siempre hay que hacer la relación "es un" (is-a). Veamos algunos ejemplos:
+
+![](http://snag.gy/ivQul.jpg)
+
+### Polimorfismo
+
 El polimorfismo nos permite tratar una subclase como si fuera una clase del tipo de su superclase. La contrapartida de esto es que solo se podrán llamar a los atributos que se encuentren disponibles para el tipo de clase declarada.
+
+![](http://snag.gy/BPoLR.jpg)
+
+Una característica muy importante de Java es la capacidad de utilizar no sólo la propia clase pero si cualquier superclase de la clase como su tipo de referencia. En el ejemplo mostrado en la diapositiva, puede referirse tanto a un objeto Shirt y Trouser un objeto con una referencia de Clothing.
