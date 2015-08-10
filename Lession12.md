@@ -276,3 +276,11 @@ El método puede ser implementado con distintos tipos de objeto, Shirt, Trourers
 ![](http://snag.gy/OxWgj.jpg)
 
 El uso de un tipo de referencia de Cloting, no permite al acceso al método getFit o getGender
+
+**Casteando el tipo de Referencia**
+
+![](http://snag.gy/DWs6X.jpg)
+
+Teniendo en cuenta que una superclase no puede tener acceso a todos los métodos del objeto que hace referencia, _¿cómo se puede acceder a esos métodos?_ La respuesta es que puede hacerlo mediante la sustitución de la referencia superclase con:
+
+* Una referencia que es el mismo tipo que el objeto. El código de este ejemplo muestra una referencia Clothing siendo arrojado a una referencia Trousers para acceder al método GetFIT, que no es accesible a través de la referencia de la ropa, por eso se dice que se realiza un casting.
