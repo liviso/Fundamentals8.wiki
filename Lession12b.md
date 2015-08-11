@@ -151,3 +151,12 @@ public class GestionarFiguras {
     }
 }
 ```
+
+La salida del programa es: 
+
+``` java
+El color de la figura es: Verde
+El area de la Figura es: 17.0
+El color de la figura es: azul
+El area de la Figura es: 50.26548245743669
+```
