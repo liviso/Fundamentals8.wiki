@@ -6,9 +6,9 @@ La abstracción permite no preocuparse de los detalles accesorios, y generalizar
 
 ![](http://snag.gy/KzHKK.jpg)
 
-Una clase que declara la existencia de métodos pero no la implementación de dichos métodos (o sea, las llaves { } y las sentencias entre ellas), se considera una clase abstracta. 
-
 ![](http://snag.gy/qbXrV.jpg)
+
+Una clase que declara la existencia de métodos pero no la implementación de dichos métodos (o sea, las llaves { } y las sentencias entre ellas), se considera una clase abstracta. 
 
 **Reglas**
 
@@ -18,3 +18,11 @@ Una clase que declara la existencia de métodos pero no la implementación de di
 * Si un método es abstracto en una clase, esta debe de ser abstracta.
 * La clase abstracta no puede ser final.
 *Si es una clase concreta, debe implementar todos los métodos abstractos.
+
+Ejemplo
+
+![](http://snag.gy/mHssm.jpg)
+
+Extendiendo de una clase Abstracta
+
+![](http://snag.gy/rw1Pa.jpg)
