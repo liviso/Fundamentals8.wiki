@@ -286,3 +286,13 @@ class TestHorse {
     }
 }
 ```
+
+Posible error de casting "ClassCastException"
+
+![](http://snag.gy/P1Sl3.jpg)
+
+El operador instanceof es usado, para evitar este tipo de errores.
+
+![](http://snag.gy/bnaeW.jpg)
+
+En este código se verifica si c1, pertenece a la clase Trousers, y evitando así que se lance una exception 
