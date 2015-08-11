@@ -80,3 +80,13 @@
 * [ZonedDateTime]
 * [Parseo del array args []]
 * [Arreglos de dos dimensiones]
+
+### Lession 12 Using Inheritance
+* [Herencia]
+   + [Relacion "Is-a"]
+   + [Relacion "Has-a"]
+* [Sobrescritura]
+* [Sobrecarga]
+* [Polimorfismo]
+* [Método Instanceof]
+* [Clases Abstractas]
