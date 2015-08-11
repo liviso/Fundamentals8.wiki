@@ -6,12 +6,6 @@ En la POO objetos son los elementos principales de construcción, pero simplemen
 
 Los objetos tienen propiedades como, tamaño, nombre, forma, color, y también tienen comportamientos.
 
-**Abstracción**
-
-La abstracción permite no preocuparse de los detalles accesorios, y generalizar y centrarse en los aspectos que permiten tener una visión global del problema.
-
-![](http://snag.gy/KzHKK.jpg)
-
 ### Encapsulación
 
 Algunos  de  los  beneficios  aportados  por  el  paradigma  de  orientación  a  objetos  (OO)  son: flexibilidad  y  mantenimiento. Para lograr esto, es necesario escribir las clases de una manera en particular. 
