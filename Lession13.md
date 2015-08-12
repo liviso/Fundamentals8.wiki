@@ -81,7 +81,7 @@ Si la ejecutamos nos imprime el objeto tal cual: con el nombre del paquete, el n
 lession13.claseObject.Coordenada@15db9742
 ```
 
-Ahora descomentamos las lineas de la clase Coordenada, las cuales contiene el método toStrng(), y volvemos a ejecutar la clase DibujaCoordenada.java
+Ahora descomentamos las lineas de la clase Coordenada, las cuales contiene el método toString(), y volvemos a ejecutar la clase DibujaCoordenada.java
 
 ``` java
 valor de x: 4.0 valor de y: 6.0
