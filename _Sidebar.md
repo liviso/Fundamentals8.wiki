@@ -92,3 +92,6 @@
 * [Clases Abstractas]
 
 ### Lession 13 Using Interfaces
+* [La clase Object]
+  + [Método toString()]
+* [Manejo de Interfaces]
