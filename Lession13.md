@@ -20,4 +20,4 @@ System.out.println(unObjeto);
 ```
 
 En el siguiente ejemplo se muestran algunos objetos creados, y se muestran en consola.
-http://snag.gy/ZZkwe.jpg
+![](http://snag.gy/ZZkwe.jpg)
