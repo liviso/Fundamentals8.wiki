@@ -95,3 +95,4 @@
 * [La clase Object]
   + [Método toString()]
 * [Manejo de Interfaces]
+  + [Mètodos default]
