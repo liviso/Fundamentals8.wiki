@@ -83,6 +83,14 @@ public interface CalVentas {
 }
 ```
 
+En las interfaces también podemos crear métodos estáticos
+
+``` java
+ public static void calculoGastos(){
+    
+}
+``` 
+
 Ahora creamos una clase con el nombre _ProductoraCemento_, la cual va a implementar la interface _CalVentas_, marcara un error, en esa linea, porque necesitamos implementar los métodos abstractos de la interface.
 ![](http://snag.gy/qSUV7.jpg)
 
