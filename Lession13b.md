@@ -141,6 +141,7 @@ public class ProductoraCemento implements CalVentas{
     }
 }
 ```
+Automáticamente se añadirá a la clase el default method y se podrá utilizar como si se tratara de un método normal.
 
 Ahora creamos una clase de prueba.
 
