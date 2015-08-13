@@ -153,6 +153,10 @@ public class ProductoraCemento implements CalVentas{
     public double calcGanancia() {
         return precioVenta-costo;
     }
+
+ public void costoTransporte(){
+        System.out.println("Costo de Transporte");
+    }
 }
 ```
 Automáticamente se añadirá a la clase el default method y se podrá utilizar como si se tratara de un método normal.
@@ -177,4 +181,20 @@ Salida
 ``` java
 Ganancia: 145.0
 Enero 2016
+```
+
+Peso si queremos acceder al método costoTransporte, con la referencia tolteca, no podemos, al menos que apliquemos el casting, veamos como:
+
+``` java
+if(tolteca instanceof ProductoraCemento){
+((ProductoraCemento)tolteca).costoTransporte();
+}
+```
+
+Salida
+
+``` java
+Ganancia: 145.0
+Enero 2016
+Costo de Transporte
 ```
