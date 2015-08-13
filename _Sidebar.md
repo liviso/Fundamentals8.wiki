@@ -74,12 +74,12 @@
 * [Sentencia switch-case](./Lession10)
 
 ### Lession 11 Working with Arrays, Loops, and Dates
-* [LocalDate]
-* [LocalDateTime]
-* [LocalTime]
-* [ZonedDateTime]
-* [Parseo del array args []]
-* [Arreglos de dos dimensiones]
+* [LocalDate](./Lession11)
+* [LocalDateTime](./Lession11)
+* [LocalTime](./Lession11)
+* [ZonedDateTime](./Lession11)
+* [Parseo del array args []](./Lession11b)
+* [Arreglos de dos dimensiones](./Lession11c)
 
 ### Lession 12 Using Inheritance
 * [Herencia]
