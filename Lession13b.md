@@ -14,7 +14,7 @@ Es un conjunto de métodos Java que una clase debe implementar .Una interface de
 
 _Una Interfaz es una clase 100% abstracta._
 
-**¿Para que se usa un interface en Java? **
+**¿Para que se usa un interface en Java?**
 
 Un interface en Java se usa para añadir flexibilidad al programa que estamos construyendo.
 
