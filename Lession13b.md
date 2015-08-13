@@ -37,5 +37,24 @@ Acceso a métodos desde una interface
 
 **Casteo de la referencia de una interface**
 
+La interface Returnable no sabe acerca de los métodos que hay en Trousers. Usando el casting podemos accesar a los métodos definidos fuera de la interface.
 
+![](http://snag.gy/8KGM6.jpg)
 
+### Metodo default en una Interface
+
+A partir de la versión 8 de Java, se pueden crear métodos default.
+
+Características
+
+* El método debe usar la palabra reservada default
+* Son métodos totalmente dentro de una interface
+* Proporciona mecanismos de herencia útiles.
+
+Ejemplo
+
+``` java
+public default void printItem() {
+
+}
+```
