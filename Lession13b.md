@@ -54,7 +54,10 @@ Características
 Ejemplo
 
 ``` java
+public interface SalesCalc{
 public default void printItem() {
+
+    }
 
 }
 ```
