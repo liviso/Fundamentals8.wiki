@@ -24,3 +24,18 @@ _Una Interfaz en una clase 100% abstracta._
 * Los métodos sobrescritos deben ser public.
 
 ![](http://snag.gy/UTI6E.jpg)
+
+**Implementando la interface Returnable**
+
+![](http://snag.gy/1KBTE.jpg)
+
+![](http://snag.gy/zUgAP.jpg)
+
+Acceso a métodos desde una interface
+
+![](http://snag.gy/8hFDg.jpg)
+
+**Casteo de la referencia de una interface**
+
+
+
