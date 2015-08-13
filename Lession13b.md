@@ -61,3 +61,105 @@ public default void printItem() {
 
 }
 ```
+Para diseñar un default method necesitamos crear una interface.
+
+Ejemplo 1.
+
+Creamos una interface con el nombre _CalVentas_, la cual va a contener un método abstracto que se encargara de calcular la ganancia.
+
+``` java
+public interface CalVentas {
+
+    public double calcGanancia();
+
+    public default void imprimirVigencia() {
+        System.out.println("Enero 2016");
+    }
+
+    public default void imprimirReporteArticulo() {
+
+        System.out.println("Ganancia: " + this.calcGanancia());
+    }
+}
+```
+
+Ahora creamos una clase con el nombre _ProductoraCemento_, la cual va a implementar la interface _CalVentas_, marcara un error, en esa linea, porque necesitamos implementar los métodos abstractos de la interface.
+![](http://snag.gy/qSUV7.jpg)
+
+``` java
+public class ProductoraCemento implements CalVentas{
+    private String nombre;
+    private double precioVenta;
+    private double costo;
+    private double peso;
+
+    public ProductoraCemento() {
+    }
+
+    public ProductoraCemento(String nombre,double precioVenta, double costo, double peso) {
+        this.nombre=nombre;
+        this.precioVenta = precioVenta;
+        this.costo = costo;
+        this.peso = peso;
+    }    
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public double getPrecioVenta() {
+        return precioVenta;
+    }
+
+    public void setPrecioVenta(double precioVenta) {
+        this.precioVenta = precioVenta;
+    }
+
+    public double getCosto() {
+        return costo;
+    }
+
+    public void setCosto(double costo) {
+        this.costo = costo;
+    }
+
+    public double getPeso() {
+        return peso;
+    }
+
+    public void setPeso(double peso) {
+        this.peso = peso;
+    }
+    
+    @Override
+    public double calcGanancia() {
+        return precioVenta-costo;
+    }
+}
+```
+
+Ahora creamos una clase de prueba.
+
+``` java
+public class TestCementoTolteca {
+    public static void main(String[] args) {
+        
+       // ProductoraCemento pc= new ProductoraCemento();
+        
+        CalVentas tolteca= new ProductoraCemento("Productora Tolteca", 345, 200, 100);
+        tolteca.imprimirReporteArticulo();
+        tolteca.imprimirVigencia();
+    }
+}
+```
+
+Salida
+
+``` java
+Ganancia: 145.0
+Enero 2016
+```
