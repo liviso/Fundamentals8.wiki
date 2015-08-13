@@ -10,7 +10,9 @@ El hecho de que TelefonoCelular herede de Comunicador limita seriamente su funci
 
 Las interfaces proveen una solución a este tipo de problemas y constituyen uno de los recursos fundamentales para el diseño de aplicaciones Java.
 
-_Una Interfaz en una clase 100% abstracta._
+Es un conjunto de métodos Java que una clase debe implementar .Una interface define un contrato que una clase tiene que cumplir al implementar los métodos .
+
+_Una Interfaz es una clase 100% abstracta._
 
 **Reglas**
 
