@@ -28,3 +28,5 @@ Salida
 Before replaceAll [Ned, Fred, Jessie, Alice, Rick]
 List. replaceAll lambda: [NED, FRED, JESSIE, ALICE, RICK]
 ```
+
+![](http://snag.gy/bVuN8.jpg)
