@@ -85,7 +85,7 @@ public class MultiplicacionMatrices {
         }
  System.out.println("\nMatriz C\n");
        
-       if(a.length==b.length){
+       if(a==b){
            for(int i=0; i<a.length; i++) {
             for(int j=0; j<b.length; j++){
                 for(int n=0; n<c.length; n++){
@@ -110,7 +110,7 @@ public class MultiplicacionMatrices {
         double b [][] = {{1,0,1},{1,2,1},{1,1,0}};
         double c [][] = {{0,0,0},{0,0,0},{0,0,0}};
        
-       if(a.length==b.length){
+       if(a==b){
            for(int i=0; i<a.length; i++) {
             for(int j=0; j<b.length; j++){
                 for(int n=0; n<c.length; n++){
