@@ -96,3 +96,5 @@
   + [Método toString()]
 * [Manejo de Interfaces]
   + [Mètodos default]
+* [Collections]
+  + [List]
