@@ -104,6 +104,11 @@ for(int i=0; i < listA.size(); i++) {
 Object obj = listA.get(i);
 }
 ```
+En java 8 podemos utilizar lamdas, veamos como 
+
+``` java
+items.forEach(lista -> System.out.println(lista));
+```
 
 **Método size()**
 
@@ -234,3 +239,28 @@ new ArrayList( Arrays.asList(nums));
 
 * Utilizar ArrayList cuando se quiera una iteración rápida, y no hacer muchas operaciones de inserción o borrado. 
 * LinkedList. Es ordenado por indice como el ArrayList pero itera más lentamente, es buena opción cuando se quiere rapidez de inserción y eliminación.
+
+### Stream en Java 8
+
+Un Stream representa una secuencia de elementos y soporta diferentes tipos de operaciones para realizar cálculos sobre esos elementos.
+
+Ejemplo 3
+
+``` java
+List<String> myList = Arrays.asList("a1", "a2", "b1", "c2", "c1");
+
+myList.stream()
+ //  .filter(s -> s.startsWith("c"))
+     .map(String::toUpperCase)
+     .forEach(System.out::println);
+```
+
+Salida
+
+``` java
+A1
+A2
+B1
+C2
+C1
+```
