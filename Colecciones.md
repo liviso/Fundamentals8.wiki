@@ -8,15 +8,22 @@ Las clases que implementan estas interfaces y que tu necesitas conocer para el e
 Pero existen más. 
 
 * collection (con c minúscula). Nombre para identificar cualquier estructura que contenga una colección de elementos y permita iterar a través de ellos. 
-* 
+* Collection: Interface java.util.Colection
+* Collections: Clase java.util.Colletions
 
 Interfaces y jerarquía de clases para colecciones.
 
 ![](http://snag.gy/3aVdN.jpg)
 
 
-List: Lista de objetos (clases que implementan List).
-Set: Únicos objetos (clases que implementan Set).
-Maps: Objetos con un único ID (clases que implementan Map).
-Queues: Objetos organizados por el orden en que se van a procesar.
+* List: Lista de objetos (clases que implementan List).
+* Set: Únicos objetos (clases que implementan Set).
+* Maps: Objetos con un único ID (clases que implementan Map).
+* Queues: Objetos organizados por el orden en que se van a procesar.
+
+La siguiente figura muestra  la estructura de un List, un Set, y un Map.
+
+![](http://snag.gy/X2OdE.jpg)
+
+**Usando la Interface List**
 
