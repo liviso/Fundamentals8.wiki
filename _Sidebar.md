@@ -98,3 +98,4 @@
   + [Mètodos default]
 * [Collections]
   + [List]
+* Expresiones lambda (NEW SE 8 Feature)
