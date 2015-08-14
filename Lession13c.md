@@ -97,7 +97,7 @@ System.out.println(element);
 }
 ```
 
-_Utilizando un cliclo for _
+_Utilizando un cliclo for_
 
 ``` java
 for(int i=0; i < listA.size(); i++) {
@@ -147,6 +147,33 @@ List <Dog> myDogs = new ArrayList <> ();
 Map <String, Dog> dogMap = new HashMap<>();
 ```
 
+### Convirtiendo un arreglo en una Lista
+La clase java.util.Arrays tiene muchos métodos estáticos de utilidad para trabajar con arrays.
+
+``` java
+String[] nums = {"one", "two", "three"};
+List<String> myList = Arrays.asList(nums);
+
+for (String numero : myList) {
+System.out.println(numero);
+}
+```
+**Convirtiendo de un array a un ArrayList**
+
+``` java
+String[] nums = {"one","two","three"};
+List<String> myList = Arrays.asList(nums);  
+ArrayList<String> myArrayList = new ArrayList(myList);
+
+```
+
+Existe un atajo, veamos como hacerlo
+
+``` java
+String[] nums = {"one","two","three"};
+ArrayList<String> myArrayList = 
+new ArrayList( Arrays.asList(nums));  
+```
 
 
 * Utilizar ArrayList cuando se quiera una iteración rápida, y no hacer muchas operaciones de inserción o borrado. 
