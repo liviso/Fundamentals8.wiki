@@ -105,7 +105,8 @@ Si utilizamos arreglos con declaración Implicita.
 ``` java
 public class MultiplicacionMatrices {
     public static void main(String[] args) {
-double a [][] = {{2,0,1},{3,0,0},{5,1,1}};
+
+        double a [][] = {{2,0,1},{3,0,0},{5,1,1}};
         double b [][] = {{1,0,1},{1,2,1},{1,1,0}};
         double c [][] = {{0,0,0},{0,0,0},{0,0,0}};
        
