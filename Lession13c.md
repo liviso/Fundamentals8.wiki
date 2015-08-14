@@ -72,51 +72,39 @@ La manera más común de examinar los elementos de un List es con el uso de un *
 
 
 ``` java
-List listA = new ArrayList();
-
-listA.add("element 0");
-listA.add("element 1");
-listA.add("element 2");
-
-//access via index
-
-System.out.println(listA.get(0));
-System.out.println(listA.get(1));
-System.out.println(listA.get(2));
-
 //access via Iterator
 Iterator iterator = listA.iterator();
 while(iterator.hasNext()){
   String element = (String) iterator.next();
 }
-
-
-//access via new for-loop
-for(Object object : listA) {
-    String element = (String) object;
-}
 ```
 
 Salida
 ``` java
-Accesando por el indice
-
-element 0
-element 1
-element 2
-
 Usando Iterator
 
 element 0
 element 1
 element 2
-
-Usando for-each
-
-element 0
-element 1
-element 2
 ```
+
+_Utilizando For-each_ 
+
+``` java
+for (Object object : listA) {
+String element = (String) object;
+System.out.println(element);
+}
+```
+
+_Utilizando un cliclo for _
+
+``` java
+for(int i=0; i < listA.size(); i++) {
+Object obj = listA.get(i);
+}
+```
+
 **Método size()**
 
 Obtiene el tamaño de la lista
