@@ -147,6 +147,62 @@ List <Dog> myDogs = new ArrayList <> ();
 Map <String, Dog> dogMap = new HashMap<>();
 ```
 
+Ejemplo 2. Utilizando Genéricos
+
+``` java
+import java.util.List;
+import java.util.ArrayList;
+
+public class Person {
+    private String nombre;
+    private String dni;
+
+    public Person(String nombre, String dni) {
+        this.nombre = nombre;
+        this.dni = dni;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getDni() {
+        return dni;
+    }
+
+    public void setDni(String dni) {
+        this.dni = dni;
+    }
+    
+    @Override
+    public String toString(){
+        return "Nombre: "+this.nombre+" Dni: "+this.dni;
+    }
+    
+}
+
+class TestPerson{
+    public static void main(String[] args) {
+        
+        Person person1= new Person("Olivia", "1234");
+        Person person2= new Person("Maria", "1235");
+        
+        List <Person>person= new ArrayList<>();
+        
+        person.add(person1);
+        person.add(person2);
+        
+        for(Person personas:person){
+            System.out.println(personas);
+        }
+    }
+}
+```
+
 ### Convirtiendo un arreglo en una Lista
 La clase java.util.Arrays tiene muchos métodos estáticos de utilidad para trabajar con arrays.
 
