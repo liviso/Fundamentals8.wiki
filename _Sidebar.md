@@ -82,20 +82,20 @@
 * [Arreglos de dos dimensiones](./Lession11c)
 
 ### Lession 12 Using Inheritance
-* [Herencia]
-   + [Relacion "Is-a"]
-   + [Relacion "Has-a"]
-* [Sobrescritura]
-* [Sobrecarga]
-* [Polimorfismo]
-* [Método Instanceof]
-* [Clases Abstractas]
+* [Herencia](./Lession12)
+   + [Relacion "Is-a"](./Lession12)
+   + [Relacion "Has-a"](./Lession12)
+* [Sobrescritura](./Lession12)
+* [Sobrecarga](./Lession12)
+* [Polimorfismo](./Lession12)
+* [Método Instanceof](./Lession12)
+* [Clases Abstractas](./Lession12b)
 
 ### Lession 13 Using Interfaces
-* [La clase Object]
-  + [Método toString()]
-* [Manejo de Interfaces]
-  + [Mètodos default]
-* [Collections]
-  + [List]
-* Expresiones lambda (NEW SE 8 Feature)
+* [La clase Object](./Lession13)
+  + [Método toString()](./Lession13)
+* [Manejo de Interfaces](./Lession13b)
+  + [Mètodos default](./Lession13b)
+* [Collections](./Lession13c)
+  + [List](./Lession13c)
+* Expresiones lambda (NEW SE 8 Feature)(./Lession13d)
