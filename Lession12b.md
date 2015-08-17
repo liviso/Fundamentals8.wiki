@@ -17,7 +17,7 @@ Una clase que declara la existencia de métodos pero no la implementación de di
 * Una clase abstracta no se puede instanciar pero si se puede heredar y las clases hijas serán las encargadas de agregar la funcionalidad a los métodos abstractos.
 * Si un método es abstracto en una clase, esta debe de ser abstracta.
 * La clase abstracta no puede ser final.
-*Si es una clase concreta, debe implementar todos los métodos abstractos.
+* Si es una clase concreta, debe implementar todos los métodos abstractos.
 
 Ejemplo
 
