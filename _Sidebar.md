@@ -98,4 +98,4 @@
   + [Mètodos default](./Lession13b)
 * [Collections](./Lession13c)
   + [List](./Lession13c)
-* Expresiones lambda (NEW SE 8 Feature)(./Lession13d)
+* [Expresiones lambda (NEW SE 8 Feature)](./Lession13d)
