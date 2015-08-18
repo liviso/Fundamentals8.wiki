@@ -29,3 +29,9 @@ Pulsamos Aceptar, y esperamos a que se descargue.
 7. Colocamos el nombre del proyecto, aparecerá una ventana en la que seleccionaremos el tipo de diagrama. 
 
 ![](http://snag.gy/z1szF.jpg)
+
+8. A partir del diagrama podemos generar el código de la clase.
+
+![](http://snag.gy/GIcPA.jpg)
+
+![](http://snag.gy/XGwl4.jpg)
