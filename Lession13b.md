@@ -198,3 +198,8 @@ Ganancia: 145.0
 Enero 2016
 Costo de Transporte
 ```
+
+* También podemos agregar métodos estáticos.
+* Se pueden declarar constantes.
+
+
