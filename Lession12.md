@@ -225,11 +225,9 @@ Creamos la clase Animal
 
 ``` java
 public class Animal {
-    public void eat(){
+
+    public void eat() {
         System.out.println("El animal come");
-    }
-     public void eat(String comida) {
-        System.out.println("El Animal come " + comida);
     }
 }
 ```
@@ -244,9 +242,15 @@ public class Horse extends Animal {
         System.out.println("El caballo come");
     }
 
+  
    public void eat(String comida) {
       System.out.println("El caballo come " + comida);
+      
     }
+   
+   public void eat(int cantidad, String comida){
+       System.out.println("El caballo come " + cantidad+" kg de "+comida);
+   }
 }
 ```
 
