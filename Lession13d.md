@@ -95,3 +95,9 @@ myList: [Ned, Fred, Jessie, Rick]
 size: 4
 myList: [Ned, Fred, Rick]
 ```
+
+Veamos un ejemplo de como podemos aplicar las expresiones lambda en la interfaz Comparable, en la clase Person creada en la lección pasada.
+
+``` java
+Collections.sort(person, (Person p1, Person p2)->p1.getNombre().compareTo(p2.getNombre()));
+```
