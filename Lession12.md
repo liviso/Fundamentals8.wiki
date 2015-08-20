@@ -52,7 +52,7 @@ Respuesta: Implementando la Herencia. Nuestro diagrama quedaría de la siguiente
 
 ![](http://snag.gy/HY275.jpg)
 
-Por ejemplo la clase Trousers (Pantalones), puede mandar llamar al método display(), que se encuentra en la clase Clothes (ropa), ya que se esta heredando.
+Por ejemplo la clase Trousers (Pantalones), puede mandar llamar al método display(), que se encuentra en la clase Clothing (ropa), ya que se esta heredando.
 
 Ahora vamos a crear nuestra clase base, es decir la superclase.
 
