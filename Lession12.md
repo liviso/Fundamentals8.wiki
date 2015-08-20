@@ -185,12 +185,7 @@ Una subclase implementa a ciertos métodos que ya fueros definidos en la impleme
 
 **Modificadores de Acceso**
 
-| Modificador | Misma Clase | Mismo Paquete | Subclase | Universo |
-|---|---|---|---|---|---|---|---|
-|private  | si | | | |
-|default| si  | | | |      
-|protected| si  | si | | |      
-|public| si | si | si | si |
+![](http://snag.gy/bMtLF.jpg)
 
 Cada vez que una clase hereda un método de su superclase, existe la posibilidad de sobrescribir el método (a menos que este haya sido declarado con el modificador de no acceso final). El beneficio de la sobrescritura es la habilidad de definir comportamiento particular para una clase especifica.
 
@@ -224,8 +219,36 @@ Básicamente un método sobrecargado no es más que un método completamente dif
 
 Para invocar un método sobrecargado, es necesario especificar los parámetros del tipo esperado según el método que queramos invocar. 
 
+Ejemplo
 
+Creamos la clase Animal 
 
+``` java
+public class Animal {
+    public void eat(){
+        System.out.println("El animal come");
+    }
+     public void eat(String comida) {
+        System.out.println("El Animal come " + comida);
+    }
+}
+```
+
+Creamos la clase Horse, para hacer uso de herencia "Horse es un Animal".
+
+``` java
+public class Horse extends Animal {
+   
+    @Override
+    public void eat() {
+        System.out.println("El caballo come");
+    }
+
+   public void eat(String comida) {
+      System.out.println("El caballo come " + comida);
+    }
+}
+```
 
 Para usar herencia siempre hay que hacer la relación "es un" (is-a). Veamos algunos ejemplos:
 
