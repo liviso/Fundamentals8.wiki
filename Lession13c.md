@@ -104,7 +104,7 @@ for(int i=0; i < listA.size(); i++) {
 Object obj = listA.get(i);
 }
 ```
-En java 8 podemos utilizar lamdas, veamos como 
+En java 8 podemos utilizar lambdas, veamos como 
 
 ``` java
 items.forEach(lista -> System.out.println(lista));
