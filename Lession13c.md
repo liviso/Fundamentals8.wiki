@@ -207,6 +207,11 @@ class TestPerson{
     }
 }
 ```
+### Interfaces Comparable y Comparator
+
+
+
+
 
 ### Convirtiendo un arreglo en una Lista
 La clase java.util.Arrays tiene muchos métodos estáticos de utilidad para trabajar con arrays.
