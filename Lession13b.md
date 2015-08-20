@@ -4,7 +4,7 @@ Habíamos comentado que Java no permite definir herencia múltiple, por lo tanto
 
 Para comprender esto formularemos la siguiente pregunta: ¿qué tienen en común un teléfono celular, un telégrafo y una paloma mensajera? La respuesta es que los tres **permiten enviar mensajes**.
 
-Si lo planteamos en términos de clases, entones deberíamos pensar en una clase base Comunicador, con un método abstracto _enviarMensaje _ y las clases _TelefonoCelular_, _PalomaMensajera _y _Telegrafo _heredando de Comunicador.
+Si lo planteamos en términos de clases, entones deberíamos pensar en una clase base Comunicador, con un método abstracto _enviarMensaje_ y las clases _TelefonoCelular_, _PalomaMensajera_ y _Telegrafo_ heredando de Comunicador.
 
 El hecho de que TelefonoCelular herede de Comunicador limita seriamente su funcionalidad ya que este probablemente debería heredar de la clase Teléfono. 
 
