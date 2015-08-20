@@ -1,5 +1,12 @@
 ### Expresiones lambda
 
+Las expresiones lambda son como los métodos utilizados como argumento para otro método. Tienen todo lo que un método tiene:
+* Los parámetros de entrada
+* Un cuerpo de método
+* Un valor de retorno
+
+![](http://snag.gy/bVuN8.jpg)
+
 **replaceAll**
 
 ``` java
@@ -28,14 +35,6 @@ Salida
 Before replaceAll [Ned, Fred, Jessie, Alice, Rick]
 List. replaceAll lambda: [NED, FRED, JESSIE, ALICE, RICK]
 ```
-
-![](http://snag.gy/bVuN8.jpg)
-
-Las expresiones lambda son como los métodos utilizados como argumento para otro método. Tienen todo lo que un método tiene:
-* Los parámetros de entrada
-* Un cuerpo de método
-* Un valor de retorno
-
 ### Las API mejoradas que utilizan Lambda
 
 Hay tres API mejoradas que aprovechan las expresiones lambda:
