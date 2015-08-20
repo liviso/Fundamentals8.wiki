@@ -209,9 +209,53 @@ class TestPerson{
 ```
 ### Interfaces Comparable y Comparator
 
+* **Comparator:** En el que tú especificas la forma en la que quieres que sean ordenados.
 
+``` java
+public class Person implements Comparator<Person>{
+......
+@Override
+    public int compare(Person per1, Person per2) {
+        if (per1.toString().length() < per2.toString().length()) {
+            return 1;
+        } else if (per1.toString().length() > per2.toString().length()) {
+            return -1;
+        } else {
+            return 0;
+        }
+    }
+}
+```
 
+Salida. Se ordenaron de acuerdo al tamaño del nombre
 
+``` java
+Nombre: Bonifacio Dni: 2235
+Nombre: Azucena Dni: 3535
+Nombre: Zuri Dni: 1235
+Nombre: Oli Dni: 3234
+```
+* **Comparable:** Ordena los elementos según su orden natural (de menor a mayor o alfabéticamente).
+
+``` java
+public class Person implements Comparable{
+.......
+@Override
+    public int compareTo(Object t) {
+        return this.nombre.compareTo(((Person)t).getNombre());
+    }
+}
+
+```
+
+Salida. Se ordenaron por el nombre
+
+``` java
+Nombre: Azucena Dni: 3535
+Nombre: Bonifacio Dni: 2235
+Nombre: Olivia Dni: 3234
+Nombre: Zuriel Dni: 1235
+```
 
 ### Convirtiendo un arreglo en una Lista
 La clase java.util.Arrays tiene muchos métodos estáticos de utilidad para trabajar con arrays.
