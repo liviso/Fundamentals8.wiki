@@ -45,10 +45,62 @@ double d= Math.round(4.3); // almacena el valor 4
 
 * double **random**(). Devuelve un número aleatorio mayor o igual que 0.0 y menor que 1.0.
 
-El siguiente programa obtiene 3 números aleatorios
+El siguiente programa obtiene 5 números aleatorios
 
 ``` java
+for(int i = 1; i<=5; i++)
+     System.out.println(Math.random());
+```
 
+Salida
+
+``` java
+0.6586423340678433
+0.35474701449674206
+0.9552201267900652
+0.8309552833908893
+0.05210677512170114
+```
+
+Para obtener un número entero entre 1 y un límite N, hay que multiplicar el número aleatorio obtenido por N, sumarle 1 y convertirlo a entero.
+
+(int)(Math.random()*N + 1);
+
+Por ejemplo, para obtener 5 números aleatorios enteros entre 1 y 6
+``` java
+for(int i = 1; i<=5; i++){
+     System.out.println((int)(Math.random()*6 + 1));
+}
+```
+
+Salida
+
+``` java
+6
+4
+5
+6
+3
+```
+
+Para obtener un número entero entre dos valores DESDE , HASTA, ambos incluidos, debemos usar la fórmula:
+ (int)(Math.random()*(HASTA-DESDE+1)+DESDE);
+
+Por ejemplo, para generar 5 números enteros al azar entre 8 y 15
+``` java
+for(int i = 1; i<=5; i++){
+     System.out.println((int)(Math.random()*(15-8+1)+8));
+}
+```
+
+Salida
+
+``` java
+12
+15
+15
+10
+10
 ```
 
 El siguiente programa utiliza esté método para generar 10 números aleatorios entre 1 y 50 y después almacenarlos en un array.
