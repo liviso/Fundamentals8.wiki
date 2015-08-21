@@ -41,7 +41,7 @@ double d= Math.floor(4.3); // almacena el valor 4.0
 double d= Math.round(4.3); // almacena el valor 4
 ```
 
-*double **pow** (double n1, double n2). Devuelve el resultado de elevar n1 a n2.
+* double **pow** (double n1, double n2). Devuelve el resultado de elevar n1 a n2.
 
 * double **random**(). Devuelve un número aleatorio mayor o igual que 0.0 y menor que 1.0.
 
