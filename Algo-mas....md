@@ -41,9 +41,17 @@ double d= Math.floor(4.3); // almacena el valor 4.0
 double d= Math.round(4.3); // almacena el valor 4
 ```
 
-*double **pow**(double n1, double n2). Devuelve el resultado de elevar n1 a n2.
+*double **pow** (double n1, double n2). Devuelve el resultado de elevar n1 a n2.
 
-* double random(). Devuelve un número aleatorio mayor o igual que 0.0 y menor que 1.0. El siguiente programa utiliza esté método para generar 10 números aleatorios entre 1 y 50 y después almacenarlos en un array.
+* double **random**(). Devuelve un número aleatorio mayor o igual que 0.0 y menor que 1.0.
+
+El siguiente programa obtiene 3 números aleatorios
+
+``` java
+
+```
+
+El siguiente programa utiliza esté método para generar 10 números aleatorios entre 1 y 50 y después almacenarlos en un array.
 
 ``` java
 public class Random {
