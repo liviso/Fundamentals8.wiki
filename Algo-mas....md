@@ -161,4 +161,23 @@ for(int i = 1; i<=5; i++){
      System.out.println(rnd.nextInt(7));
 }
 ```
-### BigDecimal
+### ¿Porque usar BigDecimal y no Double en cálculos financieros?
+
+Qué resulta del siguiente ejemplo?
+``` java 
+double unCentavo = 0.01;
+double suma=unCentavo+unCentavo+unCentavo+unCentavo+unCentavo+unCentavo;
+System.out.println(suma);
+```
+Si contestaste: 0.06, estas equivocado.
+Se imprime: 0.060000000000000005
+
+Ahora, si utilizamos BigDecimal
+
+``` java
+BigDecimal unCentavo= new BigDecimal("0.1");
+BigDecimal suma= unCentavo.add(unCentavo).add(unCentavo).add(unCentavo).add(unCentavo).add(unCentavo);
+System.out.println(suma);
+```
+
+Resultado: 0.6
