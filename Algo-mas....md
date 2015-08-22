@@ -130,4 +130,35 @@ Resultado
 11
 36
 ```
+
+Algunos métodos de la clase Random.
+
+* **nextInt**(). Devuelve un número entero positivo o negativo dentro del rango de enteros.
+* **nextInt**(int n).Devuelve un número entero >=0 y menor que n.
+* **nextDouble**().Devuelve un número positivo de tipo double mayor o igual que 0.0 y menor que 1.0
+
+Para generar 5 enteros al azar:
+``` java 
+Random rnd = new Random();
+for (int i = 1; i <= 5; i++) {
+System.out.println(rnd.nextInt());
+}
+```
+
+Salida
+
+``` java
+-1072588798
+-1051963714
+-607078746
+1683680637
+-1168607477
+```
+
+Para generar 5 enteros entre 0 y 6
+``` java
+for(int i = 1; i<=5; i++){
+     System.out.println(rnd.nextInt(7));
+}
+```
 ### BigDecimal
