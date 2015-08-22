@@ -181,3 +181,12 @@ System.out.println(suma);
 ```
 
 Resultado: 0.6
+
+**Mutiplicando valores**
+
+``` java
+ BigDecimal valor1 = new BigDecimal(3);
+ BigDecimal valor2 = new BigDecimal(5);
+ BigDecimal resultado=valor2.multiply(valor1);
+ System.out.println(resultado);
+```
