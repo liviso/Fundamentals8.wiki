@@ -103,4 +103,4 @@
   + [List](./Lession13c)
 * [Expresiones lambda (NEW SE 8 Feature)](./Lession13d)
 
-[Algo mas](./Algo-mas...)
+* [La clase Math](./Algo-mas...)
