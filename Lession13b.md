@@ -216,10 +216,7 @@ interface Baz {}
 
 interface Fi {}
 
-interface Free {}
-
-
-implements Baz{}//Error una interface no puede implementar otra interface
+interface Free implements Baz{}//Error una interface no puede implementar otra interface
 
 interface Zoo extends Foo {
 } //Error, una interface no puede extender de una clase
