@@ -5,10 +5,38 @@ Java no sabe que hacer, por lo que:
 - Crear un manejo de excepción que contiene información útil
 - Lanza la excepción al código que invoca el método problemático.
 
-Hay varios tipos diferentes de excepción.
-
 Además de excepciones, en un programa Java pueden producirse errores. Un error representa una situación anormal irreversible, como por ejemplo un fallo de la maquina virtual. Por regla general un programa no deberá intentar recuperarse de un error, dado que son situaciones que se escapan de un programador.
 
 ![](http://snag.gy/mqgh1.jpg)
 
 También puede crear sus propias excepciones simplemente extendiendo la clase java.lang.Exception. Esto es muy útil para el manejo de circunstancias excepcionales que pueden surgir en el flujo normal de una aplicación. (Ejemplo: BadCreditException).
+
+**Tipos de Excepciones**
+
+* Excepciones check (marcadas). Su captura debe de ser obligatoria, se producen al invocar a ciertos métodos de determinadas clases y son lanzadas desde el interior de dichos métodos como consecuencia de algún fallo durante la ejecución de los mismos.
+
+Todas las clases de excepciones, salvo RuntimeException y sus subclases, pertenecen a este tipo.
+
+Un ejemplo de excepción check es IOException. Esta excepción es lanzada por el método readLine() de la clase BufferedReader cuando se produce un error durante la operación de lectura, lo que obliga al programa que va a hacer uso de dicho método a capturar la excepción.
+
+* Excepciones Uncheck (no marcadas). Pertenecen a este grupo todas las excepciones de tiempo de ejecución, es decir RuntimeException y todas sus subclases. 
+
+No es obligatorio capturar dentro de un programa Java una excepción no marcada, el motivo es que gran parte de ellas (NullPointerException, ClassCastException), se producen como consecuencia de una mala programación.
+
+Ejemplo 
+
+![](http://snag.gy/8uUvO.jpg)
+
+![](http://snag.gy/OUTo8.jpg)
+
+Exception es subclase de Throwable. 
+
+Si durante la ejecución de un programa Java se produce una excepcion y está no es capturada, la maquina virtual provoca la finalización inmediata del mismo, enviando a la consola el volcado de pila.
+
+![](http://snag.gy/GUWs2.jpg)
+
+**Captura de Excepciones**
+
+Permite cachar el objeto de excepción lanzado por la instrucción e indicar las diferentes acciones a realizar según la clase de excepción producida.
+
+![](http://snag.gy/5Gbht.jpg)
