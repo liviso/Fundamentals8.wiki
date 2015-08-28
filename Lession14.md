@@ -90,3 +90,46 @@ Back to main method
 ```
 
 ![](http://snag.gy/SKQ4w.jpg)
+
+Mala Practica
+
+![](http://snag.gy/TeFab.jpg)
+
+**Excepciones Multiples**
+
+``` java
+import java.io.File;
+import java.io.IOException;
+
+public class ManejoArchivo {
+
+    public static void main(String args[]) {
+        try {
+            createFile();
+        } catch (IOException ioe) {
+            System.out.println(ioe);
+        } catch (IllegalArgumentException iae) {
+            System.out.println(iae);
+        } catch (Exception e) {
+            System.out.println(e);
+        }
+    }
+
+    public static void createFile() throws IOException {
+        File testF = new File("C:\\Users\\Livs\\Desktop");
+        File tempF = testF.createTempFile("tem", null, testF);
+
+        System.out.println("Temp filename: " + tempF.getPath());
+        int myInt[] = new int[5];
+        myInt[5] = 25;
+    }
+}
+```
+
+**Creando nuestras propias Excepciones**
+
+**Finally**
+
+Su uso es opcional. El bloque finally se ejecutará tanto si se produce una excepción como si no, garantizando así que un determinado conjunto de instrucciones siempre sean ejecutadas.
+
+Si se produce una excepción en try, el bloque finally se ejecutará después del catch para el tratamiento de la excepción. En caso de que no hubiese ningún catch para el tratamiento de la excepción producida, el bloque finally se ejecutara antes de propagar la excepción. 
