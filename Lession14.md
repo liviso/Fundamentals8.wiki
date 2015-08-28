@@ -133,3 +133,15 @@ public class ManejoArchivo {
 Su uso es opcional. El bloque finally se ejecutará tanto si se produce una excepción como si no, garantizando así que un determinado conjunto de instrucciones siempre sean ejecutadas.
 
 Si se produce una excepción en try, el bloque finally se ejecutará después del catch para el tratamiento de la excepción. En caso de que no hubiese ningún catch para el tratamiento de la excepción producida, el bloque finally se ejecutara antes de propagar la excepción. 
+
+**Algunas Reglas**
+
+* El bloque finally siempre se va a ejecutar.
+* Si hay un try, debe existir un catch o un finally.
+* Debe ir de la más especifica a la más general.
+* Las excepciones check deben ser tratadas.
+* Las excepciones uncheck pueden ser o no tratadas.
+* Throw crea tu propia excepcion.
+* Puedes lanzar tus propias excepciones.
+* Puede haber mas de un catch.
+* Solo puede haber un bloque finally.
