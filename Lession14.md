@@ -9,7 +9,8 @@ Además de excepciones, en un programa Java pueden producirse errores. Un error 
 
 ![](http://snag.gy/mqgh1.jpg)
 
-También puede crear sus propias excepciones simplemente extendiendo la clase java.lang.Exception. Esto es muy útil para el manejo de circunstancias excepcionales que pueden surgir en el flujo normal de una aplicación. (Ejemplo: BadCreditException).
+También puede crear sus propias excepciones simplemente extendiendo la clase java.lang.Exception. Esto es muy útil para el manejo de circunstancias excepcionales que pueden surgir en el flujo normal de una aplicación. (Ejemplo: 
+BadCreditException).
 
 **Tipos de Excepciones**
 
@@ -40,3 +41,52 @@ Si durante la ejecución de un programa Java se produce una excepcion y está no
 Permite cachar el objeto de excepción lanzado por la instrucción e indicar las diferentes acciones a realizar según la clase de excepción producida.
 
 ![](http://snag.gy/5Gbht.jpg)
+
+Sentencia Try-Catch
+
+* try es un bloque para detectar excepciones.
+* catch es un manejador para capturar excepciones de los bloques try.
+
+Ejemplo 1
+
+``` java
+int numerador=0;
+int denominador=10;
+try{
+double division= numerador/denominador;
+}catch(ArithmeticException e){
+System.out.println("No se puede dividir entre 0");
+}   
+```
+Ejemplo 2
+
+``` java
+public class Utils {
+    
+    public void doThis(){
+        try {
+            doThat();
+        } catch (Exception e) {
+            System.out.println("doThis - Exception caught "+e.getMessage());
+        }
+    }
+    public void doThat() throws Exception {
+        System.out.println("doThat: Throwiing exception");
+        throw new Exception("Ouch!");
+    }
+    public static void main(String[] args) {
+       Utils theUtils= new Utils();
+       theUtils.doThis();
+        System.out.println("Back to main method");
+    }
+}
+```
+Salida
+
+```  java
+doThat: Throwiing exception
+doThis - Exception caught Ouch!
+Back to main method
+```
+
+![](http://snag.gy/SKQ4w.jpg)
