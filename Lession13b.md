@@ -24,7 +24,6 @@ Un interface en Java se usa para añadir flexibilidad al programa que estamos co
 * Una interfaz no puede implementar otra interfaz.
 * Una interfaz si puede heredar de varias interfaces.
 * Todos los métodos de una interfaz son _public abstract_
-* Todos los atributos de una interfaz son _public final_
 * Si una clase concreta implementa a una interfaz, se deben de implementar todos los métodos abstractos.
 * Una interfaz no puede ser final.
 * Los métodos sobrescritos deben ser public.
